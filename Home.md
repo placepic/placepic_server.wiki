@@ -12,7 +12,7 @@ baseURI:
 
 
 ### 검색 및 정렬
-
+[GET - 카테고리 불러오기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 
 ### place 게시물 관리
 
