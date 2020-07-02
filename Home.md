@@ -3,7 +3,7 @@ Welcome to the placepic_server wiki!
 baseURI:
 
 ### API 명세서 예시
-[명세서 예시](https://github.com/placepic/placepic_server/wiki/%EC%98%88%EC%8B%9C)
+[GET - 명세서 예시 (영훈) ](https://github.com/placepic/placepic_server/wiki/%EC%98%88%EC%8B%9C)
 
 ### 회원 관리
 
