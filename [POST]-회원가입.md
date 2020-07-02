@@ -1,6 +1,6 @@
 ## [POST] 회원가입 (동관)
 
-> 혁 - `Issue #13`
+> 동관 - `Issue #13`
 >
 > | 메소드 | 경로         | 짧은 설명 |
 > | ------ | ------------ | --------- |
@@ -39,11 +39,11 @@
     "message":"회원가입 성공",
     "data":[
         {
-            "email":"imageUrl",
-            "password":0,
-            "userName":"name",
-            "userBirth":"name",
-            "gender":true
+            "email":"ehdrhks0568@gmail.com",
+            "password": "1234",
+            "userName":"김동관",
+            "userBirth":"1995-01-21",
+            "gender": 1
         }
     ]
 }
