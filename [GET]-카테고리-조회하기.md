@@ -11,7 +11,8 @@ token: token
 ```
 
 
-#### 성공 statusCode : 200
+#### 성공 
+* statusCode : 200
 ```json
 {
     "success": true,
