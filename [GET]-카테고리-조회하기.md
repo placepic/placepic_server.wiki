@@ -11,7 +11,7 @@ token: token
 ```
 
 
-#### 성공
+#### 성공 statusCode : 200
 ```json
 {
     "success": true,
@@ -40,10 +40,10 @@ token: token
     ]
 }
 ```
-#### 실패
+#### 실패 
 
 
-* 서버 내부 에러
+* 서버 내부 에러 statusCode : 500
 ```json
 {
     "success": false,
