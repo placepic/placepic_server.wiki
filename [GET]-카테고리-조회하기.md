@@ -1,0 +1,53 @@
+## [GET] 카테고리 조회하기 (영훈)
+> 영훈 - `Issue #17`
+
+| 메소드 | 경로                 | 짧은 설명                 |
+| ------ | -------------------- | ------------------------- |
+| GET    | /category/ | 모든 카테고리 불러오기 |
+### 요청 헤더
+```json
+Content-Type: application/json
+token: token
+```
+
+
+#### 성공
+```json
+{
+    "success": true,
+    "message": "카테 고리 불러오기 성공",
+    "data": [
+        {
+            "categoryIdx": 1,
+            "categoryName": "맛집"
+        },
+        {
+            "categoryIdx": 2,
+            "categoryName": "술집"
+        },
+        {
+            "categoryIdx": 3,
+            "categoryName": "카페"
+        },
+        {
+            "categoryIdx": 4,
+            "categoryName": "스터디"
+        },
+        {
+            "categoryIdx": 5,
+            "categoryName": "공간"
+        }
+    ]
+}
+```
+#### 실패
+
+
+* 서버 내부 에러
+```json
+{
+    "success": false,
+    "message": "서버 내부 에러"
+}
+```
+------
