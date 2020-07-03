@@ -12,7 +12,7 @@ baseURI:
 
 ### 카테고리 & 키워드 & 지하철 조회
 
-* [GET - 카테고리별 키워드 태그 조회 (영훈)] (https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%82%A4%EC%9B%8C%EB%93%9C-%ED%83%9C%EA%B7%B8-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0-(%EC%98%81%ED%9B%88)
+* [GET - 카테고리별 키워드 태그 조회 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%82%A4%EC%9B%8C%EB%93%9C-%ED%83%9C%EA%B7%B8-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0-(%EC%98%81%ED%9B%88))
 * [GET - 카테고리 불러오기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 * [GET - 지하철 정보 불러오기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%A7%80%ED%95%98%EC%B2%A0-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0-(%EC%98%81%ED%9B%88))
 
