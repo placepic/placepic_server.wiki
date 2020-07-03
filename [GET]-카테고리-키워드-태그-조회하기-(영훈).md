@@ -24,10 +24,9 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 ```
 
 ### 요청 파라미터
-| categoryIdx | 해당 카테고리의 기본정보 태그               |
+| 파라미터name | 데이터타입            |
 | ------ | -------------------- | 
-|  1   | 맛집 | 
-|  2  | 술집| 
+|  categoryIdx   | INTEGER | 
 
 #### 성공 
 * statusCode : 200 
