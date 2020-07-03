@@ -23,10 +23,11 @@ Content-Type: application/json
 token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4giLCJpYXQiOjE1OTM2OTkxODMsImV4cCI6MTU5NjI5MTE4MywiaXNzIjoicGxhY2VwaWMifQ.rmFbeBfviyEzbMlMM4b3bMMiRcNDDbiX8bQtwL_cuN0
 ```
 
-### 요청 파라미터
-| 파라미터name | 데이터타입            |
-| ------ | -------------------- | 
-|  categoryIdx   | INTEGER | 
+### 요청 쿼리 (또는 파라미터, 바디)
+| key   | 설명   | 타입   | 비고     |
+| ----- | ------ | ------ | -------- |
+| categoryIdx | 카테고리 키값 | INTEGER | NON-NULL |
+
 
 #### 성공 
 * statusCode : 200 
