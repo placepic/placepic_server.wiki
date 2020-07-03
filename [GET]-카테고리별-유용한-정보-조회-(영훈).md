@@ -27,7 +27,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 |  categoryIdx   | INTEGER | 
 
 #### 성공 
-* statusCode : 200 
+* header statusCode : 200 
 ```json
 {
     "status": 200,
@@ -60,7 +60,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 #### 실패 
 
 
-* 서버 내부 에러 statusCode : 500
+* 서버 내부 에러 header statusCode : 500
 ```json
 {
     "status": 500,
