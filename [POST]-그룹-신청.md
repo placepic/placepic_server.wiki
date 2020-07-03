@@ -1,0 +1,52 @@
+## [POST] 그룹신청 (동관)
+
+> - 동관`Issue #19`
+>
+> | 메소드 | 경로         | 짧은 설명 |
+> | ------ | ------------ | --------- |
+> | POST   | /auth/groups/:groupIdx/apply |  그룹 신청   |
+
+### 요청 헤더
+
+```json
+Content-Type: application/json
+token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4giLCJpYXQiOjE1OTM2OTkxODMsImV4cCI6MTU5NjI5MTE4MywiaXNzIjoicGxhY2VwaWMifQ.rmFbeBfviyEzbMlMM4b3bMMiRcNDDbiX8bQtwL_cuN0
+```
+
+
+### 응답 바디
+
+| key      | 설명     | 타입   | 비고 |
+| -------- | -------- | ------ | ---- |
+| part   | 소속   | String |      |
+| phoneNumber | 전화번호 | String |      |
+
+#### 성공
+
+* header statusCode: 201
+
+```json
+{
+    "success": true,
+    "message": "그룹 신청 성공",
+    "data": {
+        "userIdx": 3,
+        "groupIdx": "2",
+        "userPart": "26기 server파트"
+    }
+}
+```
+
+#### 실패
+
+* 서버 내부 에러 header statusCode: 500
+
+```json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 에러"
+}
+```
+
+------
