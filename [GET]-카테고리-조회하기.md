@@ -4,6 +4,18 @@
 | 메소드 | 경로                 | 짧은 설명                 |
 | ------ | -------------------- | ------------------------- |
 | GET    | /category/ | 모든 카테고리 불러오기 |
+
+### 카테고리 정보
+| 카테고리 인덱스(Key) | 카테고리 이름(Value)                 |
+| ------ | -------------------- | 
+|  1   | 맛집 | 
+|  2  | 술집| 
+|  3  |카페 | 
+|  4  | 스터디| 
+|  5  |공간 | 
+
+
+
 ### 요청 헤더
 ```json
 Content-Type: application/json
@@ -16,7 +28,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 ```json
 {
     "success": true,
-    "message": "카테 고리 불러오기 성공",
+    "message": "카테고리 불러오기 성공",
     "data": [
         {
             "categoryIdx": 1,
