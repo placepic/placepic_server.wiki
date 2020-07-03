@@ -12,7 +12,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 
 
 #### 성공 
-* statusCode : 200
+* Header statusCode : 200
 ```json
 {
     "status": 200,
@@ -98,7 +98,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 #### 실패 
 
 
-* 서버 내부 에러 statusCode : 500
+* 서버 내부 에러  Header statusCode : 500
 ```json
 {
     "success": false,
