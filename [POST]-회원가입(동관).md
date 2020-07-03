@@ -27,10 +27,7 @@
 | userName  | 이름     | String |      |
 | userBirth | 생일     | String |      |
 | gender    | 성별     | Int    |      |
-|           |          |        |      |
-|           |          |        |      |
-|           |          |        |      |
-|           |          |        |      |
+
 
 #### 성공
 
