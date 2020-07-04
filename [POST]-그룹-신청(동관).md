@@ -12,6 +12,11 @@
 Content-Type: application/json
 token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4giLCJpYXQiOjE1OTM2OTkxODMsImV4cCI6MTU5NjI5MTE4MywiaXNzIjoicGxhY2VwaWMifQ.rmFbeBfviyEzbMlMM4b3bMMiRcNDDbiX8bQtwL_cuN0
 ```
+### 요청 쿼리
+
+| key      | 설명     | 타입   | 비고 |
+| -------- | -------- | ------ | ---- |
+| userIdx   | 고유 유저 번호   | INT |      |
 
 
 ### 응답 바디
