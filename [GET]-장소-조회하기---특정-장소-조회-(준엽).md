@@ -37,6 +37,7 @@ token: token
 | subway | 지하철 정보 | Object |  |
 | tag | 태그 정보 | Object | 키워드, 장소정보 포함 |
 | user | 작성자 정보 | Object |  |
+| imageUrl | 장소의 imageUrl들 | String[] | 0번 인덱스가 썸네일 이미지 |
 
 #### 성공
 ```json
@@ -45,45 +46,70 @@ token: token
     "success": true,
     "message": "장소 조회 성공",
     "data": {
-        "placeIdx": 2,
-        "placeName": "place2 name",
-        "placeAddress": "place2 address",
-        "placeRoadAddress": "place2 road address",
-        "placeMapX": 1,
-        "placeMapY": 1,
-        "placeCreatedAt": 1593713473,
-        "placeUpdatedAt": 1593713473,
-        "placeReview": "place2 review!!",
+        "placeIdx": 306286550517,
+        "placeName": "순남시래기 서강대점",
+        "placeAddress": "서울특별시 마포구 신수동 81-136",
+        "placeRoadAddress": "서울특별시 마포구 백범로 28 제2서강빌",
+        "placeMapX": 306286,
+        "placeMapY": 550517,
+        "placeCreatedAt": 1594044454,
+        "placeUpdatedAt": 1594044454,
+        "placeReview": "아니 난 여기 오늘 못감 ",
         "category": {
-            "categoryIdx": 3,
-            "categoryName": "카페"
+            "categoryIdx": 1,
+            "categoryName": "맛집"
         },
         "groupIdx": 1,
-        "placeViews": 1,
-        "tag": [],
-        "subway": [
+        "placeViews": 0,
+        "tag": [
             {
-                "subwayIdx": 1,
-                "subwayLine": 4,
-                "subwayName": "금정"
+                "tagIdx": 1,
+                "tagName": "가성비있는",
+                "tagIsBasic": 0,
+                "categoryIdx": 1
             },
             {
-                "subwayIdx": 2,
-                "subwayLine": 2,
-                "subwayName": "신대방"
+                "tagIdx": 2,
+                "tagName": "해장하기좋은",
+                "tagIsBasic": 0,
+                "categoryIdx": 1
             },
             {
-                "subwayIdx": 3,
-                "subwayLine": 7,
-                "subwayName": "용마산"
+                "tagIdx": 3,
+                "tagName": "단체석있는",
+                "tagIsBasic": 0,
+                "categoryIdx": 1
+            },
+            {
+                "tagIdx": 7,
+                "tagName": "24시간",
+                "tagIsBasic": 1,
+                "categoryIdx": 1
+            },
+            {
+                "tagIdx": 8,
+                "tagName": "남녀분리화장실",
+                "tagIsBasic": 1,
+                "categoryIdx": 1
+            },
+            {
+                "tagIdx": 9,
+                "tagName": "내부화장실",
+                "tagIsBasic": 1,
+                "categoryIdx": 1
             }
         ],
+        "subway": [],
         "user": {
-            "userIdx": 2,
-            "userName": "김동관",
-            "email": "sunilair@naver.com",
+            "userIdx": 3,
+            "userName": "최영훈",
+            "email": "test",
             "profileURL": ""
-        }
+        },
+        "imageUrl": [
+            "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594044445998.png",
+            "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594044446010.jpeg"
+        ]
     }
 }
 ```
