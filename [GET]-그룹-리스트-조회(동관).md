@@ -34,82 +34,47 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
         "groupIdx": [
             {
                 "groupIdx": 1,
-                "groupInfo": [
-                    {
-                        "groupName": "group1 Name",
-                        "groupImage": "group1 image url"
-                    }
-                ],
-                "Usercnt": [
-                    {
-                        "countUser": 2
-                    }
-                ],
-                "Postcnt": [
-                    {
-                        "countPlace": 3
-                    }
-                ]
-            },
-            {
+                "groupName" : "group1 Name",
+                "groupImage" : "groupImage",
+                "groupUserCnt" : "3",
+                :groupPostCnt" : "20"
+
+               },
+             {
                 "groupIdx": 2,
-                "groupInfo": [
-                    {
-                        "groupName": "group2Name",
-                        "groupImage": "group2 image url"
-                    }
-                ],
-                "Usercnt": [
-                    {
-                        "countUser": 0
-                    }
-                ],
-                "Postcnt": [
-                    {
-                        "countPlace": 0
-                    }
-                ]
-            },
-            {
+                "groupName" : "group2 Name",
+                "groupImage" : "group2 Image",
+                "groupUserCnt" : "10",
+                :groupPostCnt" : "19"
+
+               },
+
+             {
                 "groupIdx": 3,
-                "groupInfo": [
-                    {
-                        "groupName": "group3Name",
-                        "groupImage": "group3 image url"
-                    }
-                ],
-                "Usercnt": [
-                    {
-                        "countUser": 0
-                    }
-                ],
-                "Postcnt": [
-                    {
-                        "countPlace": 0
-                    }
-                ]
-            },
-            {
-                "groupIdx": 2,
-                "groupInfo": [
-                    {
-                        "groupName": "group2Name",
-                        "groupImage": "group2 image url"
-                    }
-                ],
-                "Usercnt": [
-                    {
-                        "countUser": 0
-                    }
-                ],
-                "Postcnt": [
-                    {
-                        "countPlace": 0
-                    }
-                ]
-            }
-        ]
-    }
+                "groupName" : "group3 Name",
+                "groupImage" : "group3 Image",
+                "groupUserCnt" : "41",
+                :groupPostCnt" : "20"
+
+               },
+
+
+                  {
+                "groupIdx": 4,
+                "groupName" : "group4 Name",
+                "groupImage" : "group4 Image",
+                "groupUserCnt" : "20",
+                :groupPostCnt" : "50"
+
+               }
+
+
+
+
+
+              
+            
+          ]
 }
 ```
 
