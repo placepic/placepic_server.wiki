@@ -9,6 +9,7 @@
 
 ### 그룹 관리
 * [POST - 그룹신청 (동관)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EA%B7%B8%EB%A3%B9-%EC%8B%A0%EC%B2%AD)
+* [GET - 그룹리스트 조회 (동관 ] (https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EA%B7%B8%EB%A3%B9-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C(%EB%8F%99%EA%B4%80))
 
 ### 카테고리 & 키워드 & 지하철 조회
 
