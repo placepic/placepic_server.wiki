@@ -53,6 +53,7 @@ token: token
 | userName | 작성자 이름 | String |  |
 | email | 작성자 이메일 | String | 이메일이 없으면 '' |
 | profileUrl | 작성자 프로필 url | String | 프로필이 없으면 '' |
+| imageUrl | 장소의 imageUrl들 | String[] | 0번 인덱스가 썸네일 이미지 |
 
 #### 성공
 ```json
@@ -61,6 +62,72 @@ token: token
     "success": true,
     "message": "장소 조회 성공",
     "data": [
+        {
+            "placeIdx": 306286550517,
+            "placeName": "순남시래기 서강대점",
+            "placeAddress": "서울특별시 마포구 신수동 81-136",
+            "placeRoadAddress": "서울특별시 마포구 백범로 28 제2서강빌",
+            "placeMapX": 306286,
+            "placeMapY": 550517,
+            "placeCreatedAt": 1594044454,
+            "placeUpdatedAt": 1594044454,
+            "placeReview": "아니 난 여기 오늘 못감 ",
+            "category": {
+                "categoryIdx": 1,
+                "categoryName": "맛집"
+            },
+            "groupIdx": 1,
+            "placeViews": 0,
+            "tag": [
+                {
+                    "tagIdx": 1,
+                    "tagName": "가성비있는",
+                    "tagIsBasic": 0,
+                    "categoryIdx": 1
+                },
+                {
+                    "tagIdx": 2,
+                    "tagName": "해장하기좋은",
+                    "tagIsBasic": 0,
+                    "categoryIdx": 1
+                },
+                {
+                    "tagIdx": 3,
+                    "tagName": "단체석있는",
+                    "tagIsBasic": 0,
+                    "categoryIdx": 1
+                },
+                {
+                    "tagIdx": 7,
+                    "tagName": "24시간",
+                    "tagIsBasic": 1,
+                    "categoryIdx": 1
+                },
+                {
+                    "tagIdx": 8,
+                    "tagName": "남녀분리화장실",
+                    "tagIsBasic": 1,
+                    "categoryIdx": 1
+                },
+                {
+                    "tagIdx": 9,
+                    "tagName": "내부화장실",
+                    "tagIsBasic": 1,
+                    "categoryIdx": 1
+                }
+            ],
+            "subway": [],
+            "user": {
+                "userIdx": 3,
+                "userName": "최영훈",
+                "email": "test",
+                "profileURL": ""
+            },
+            "imageUrl": [
+                "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594044445998.png",
+                "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594044446010.jpeg"
+            ]
+        },
         {
             "placeIdx": 445419356306,
             "placeName": "place1 name",
@@ -84,7 +151,8 @@ token: token
                 "userName": "김동관",
                 "email": "sunilair@naver.com",
                 "profileURL": ""
-            }
+            },
+            "imageUrl": []
         }
     ]
 }
