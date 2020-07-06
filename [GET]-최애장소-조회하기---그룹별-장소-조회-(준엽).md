@@ -1,4 +1,4 @@
-## [GET] 최애장소 조회하기 - 그룹별 장소 조회 (홍준엽)
+## [GET] 최애장소 조회하기 - 그룹별 장소 조회 (준엽)
 > 준엽 - `ISSUE #24`
 
 | 메소드 | 경로 | 설명 |
@@ -34,7 +34,6 @@ token: token
 | placeMapY | 장소 y좌표 | Number |  |
 | placeCreatedAt | 장소 등록 시간 | Number | Unix 시간 |
 | placeUpdatedAt | 장소 업데이트 시간 | Number | Unix 시간 |
-| userIdx | 작성자 index | Number |  |
 | placeReview | 장소 리뷰 | String |  |
 | category | 장소 카테고리 객체 | Object |  |
 | categoryIdx | 장소 카테고리의 index | Number |  |
@@ -49,6 +48,11 @@ token: token
 | subwayIdx | 장소 지하철 index | Number |  |
 | subwayLine | 장소 지하철 호선 number | Number |  |
 | subwayName | 장소 지하철 이름 | String | |
+| user | 작성자 정보 | Object |  |
+| userIdx | 작성자 index | Number |  |
+| userName | 작성자 이름 | String |  |
+| email | 작성자 이메일 | String | 이메일이 없으면 '' |
+| profileUrl | 작성자 프로필 url | String | 프로필이 없으면 '' |
 
 #### 성공
 ```json
