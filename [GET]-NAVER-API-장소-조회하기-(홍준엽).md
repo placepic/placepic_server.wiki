@@ -2,7 +2,7 @@
 > 준엽 - `ISSUE #29`
 
 | 메소드 | 경로 | 설명 |
-|:—:|:---:|:—:|
+|:—--:|:---:|:--—:|
 | GET | /search/place/:groupIdx?query=김밥천 | Naver API를 이용한 장소 검색 |
 
 
@@ -14,7 +14,7 @@ token: token
 
 ### 요청 쿼리 (또는 파라미터, 바디)
 | key                        | 설명                        | 타입    | 비고          |
-| :—: | :—: | :—: | :—: |
+| :—--: | :—--: | :—--: | :—--: |
 | groupIdx | 검색하는 그룹의 index | String | params |
 | query | 검색 키워드 | String | query |
 
@@ -22,7 +22,7 @@ token: token
 
 ### 응답 바디
 | key                        | 설명                        | 타입    | 비고          |
-| :—: | :—: | :—: | :—: |
+| :—--: | :—--: | :—--: | :—--: |
 | placeId | 장소 id | Number | placeMapX + placeMapY |
 | title | 장소 이름 | String |  |
 | address | 장소 주소 | String |  |
