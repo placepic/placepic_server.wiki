@@ -22,20 +22,22 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 ```
 
 ### 요청 바디
-| name | 데이터타입            |
-| ------ | -------------------- | 
-|  image   | file(JPG, JPEG, PNG) | 
-|placeIdx |INTEGER |
-|title |STRING |
-|address |STRING|
-|roadAddress |STRING |
-|mapx | |
-|mpay | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| name | 데이터타입            | 설명 |
+| ------ | -------------------- |  ----|
+|  image   | file(JPG, JPEG, PNG) | 이미지 파일 (array 10개까지 )
+|placeIdx |INTEGER |  장소ID ( 기본키 
+|title |STRING | 장소 이름 |
+|address |STRING| 장소 주소 |
+|roadAddress |STRING | 장소 도로명 주소|
+|mapx |INTEGER | 네이버 API x좌표|
+|mpay |INTEGER | 네이버 API y좌표
+|placeReview | STRING| 장소 리뷰|
+|categoryIdx | INTEGER| 카테고리 아이디 |
+|groupIdx |INTEGER | 그룹 아이디 |
+|tags |INTEGER(Array) | 키워드 태그들 (array )
+|infoTags |INTEGER(Array) | 기본 정보 태그들 (array)
+|subwayName|STRING| 지하철 이름|
+|subwayLine|INTEGER| 지하철 라인 |
 
 
 
@@ -45,30 +47,10 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 {
     "status": 200,
     "success": true,
-    "message": "태그 읽어오기 성공",
-    "data": [
-        {
-            "tagIdx": 9,
-            "tagName": "남녀분리화장실",
-            "tagIsBasic": 1,
-            "categoryIdx": 1
-        },
-        {
-            "tagIdx": 10,
-            "tagName": "내부화장실",
-            "tagIsBasic": 1,
-            "categoryIdx": 1
-        },
-        {
-            "tagIdx": 11,
-            "tagName": "핸드폰충전가능",
-            "tagIsBasic": 1,
-            "categoryIdx": 1
-        }
-    ]
+    "message": "장소 글쓰기 완료"
 }
+
 ```
-> 유용한 키워드 태그와 차별점은 "tagIsBasic"(key)의 value값이 다릅니다.  0이면 키워드태그, 1이면 유용한정보 태그입니다.
 
 #### 실패 
 
