@@ -2,7 +2,7 @@
 > 준엽 - `ISSUE #24`
 
 | 메소드 | 경로 | 설명 |
-|:—:|:---:|:—:|
+|:---:|:---:|:---:|
 | GET | /places | 전체 장소 조회 |
 
 
@@ -19,7 +19,7 @@ token: token
 
 ### 응답 바디
 | key                        | 설명                        | 타입    | 비고          |
-| :—: | :—: | :—: | :—: |
+| :---: | :---: | :---: | :---: |
 | placeIdx | 장소 index | Number |  |
 | placeName | 장소 이름 | String |  |
 | placeAddress | 장소 주소 | String |  |
