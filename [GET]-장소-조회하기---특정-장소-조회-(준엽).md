@@ -34,27 +34,57 @@ token: token
 | categoryIdx | 장소 카테고리의 index | Number |  |
 | groupIdx | 장소 그룹의 index | Number |  |
 | placeViews | 장소 검색 횟수 | Number |  |
+| subway | 지하철 정보 | Object |  |
+| tag | 태그 정보 | Object | 키워드, 장소정보 포함 |
+| user | 작성자 정보 | Object |  |
 
 #### 성공
 ```json
 {
-	"status":200,
-	"message":"장소 조회 성공",
-	"data": {
-		"placeIdx": 306222550331,
-		"placeName": "옥정",
-		"placeAddress": "서울특별시 마포구 신수동 93-21",
-		"placeRoadAddress": "서울특별시 마포구 신수로 106",
-		"placeMapX": 306222,
-		"placeMapY": 550331,
-		"placeCreatedAt": 1593710000,
-		"placeUpdatedAt": 1593710000,
-		"userIdx": 2,
-		"placeReview": "jmt",
-		"categoryIdx": 1,
-		"groupIdx": 1,
-		"placeViews": 0
-	},
+    "status": 200,
+    "success": true,
+    "message": "장소 조회 성공",
+    "data": {
+        "placeIdx": 2,
+        "placeName": "place2 name",
+        "placeAddress": "place2 address",
+        "placeRoadAddress": "place2 road address",
+        "placeMapX": 1,
+        "placeMapY": 1,
+        "placeCreatedAt": 1593713473,
+        "placeUpdatedAt": 1593713473,
+        "placeReview": "place2 review!!",
+        "category": {
+            "categoryIdx": 3,
+            "categoryName": "카페"
+        },
+        "groupIdx": 1,
+        "placeViews": 1,
+        "tag": [],
+        "subway": [
+            {
+                "subwayIdx": 1,
+                "subwayLine": 4,
+                "subwayName": "금정"
+            },
+            {
+                "subwayIdx": 2,
+                "subwayLine": 2,
+                "subwayName": "신대방"
+            },
+            {
+                "subwayIdx": 3,
+                "subwayLine": 7,
+                "subwayName": "용마산"
+            }
+        ],
+        "user": {
+            "userIdx": 2,
+            "userName": "김동관",
+            "email": "sunilair@naver.com",
+            "profileURL": ""
+        }
+    }
 }
 ```
 #### 실패
