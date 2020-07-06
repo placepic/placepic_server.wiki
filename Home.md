@@ -29,6 +29,7 @@
 ### 검색 및 정렬
 
 ### place 게시물 관리
+* [POST - place 게시물 등록하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-Place-%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%9E%91%EC%84%B1)
 
 
 
