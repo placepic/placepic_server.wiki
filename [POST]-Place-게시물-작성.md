@@ -17,7 +17,7 @@
 
 ### 요청 헤더
 ```json
-Content-Type: multipart/form-data; boundary=<calculated when request is sent>
+Content-Type: multipart/form-data;
 token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4giLCJpYXQiOjE1OTM2OTkxODMsImV4cCI6MTU5NjI5MTE4MywiaXNzIjoicGxhY2VwaWMifQ.rmFbeBfviyEzbMlMM4b3bMMiRcNDDbiX8bQtwL_cuN0
 ```
 
@@ -53,6 +53,60 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 ```
 
 #### 실패 
+
+
+* 요청 body값이 없을때 없을때 header statusCode : 400
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "필수 입력 값이 없습니다."
+}
+```
+* 잘못된 카테고리 header statusCode : 400
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "카테고리 정보 없음."
+}
+```
+
+* 그릅 유저와 상관 없는 유저가 접근했을때 header statusCode : 400
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "잘못된 접근입니다."
+}
+```
+
+* 잘못된 태그 정보 접근 header statusCode : 400
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "기본 정보 태그 에러."
+}
+```
+
+* 잘못된 유용한 정보 태그 정보 에러 header statusCode : 400
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "유용한 정보 태그 에러"
+}
+```
+
+* 지하철 에러 에러 header statusCode : 400
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "올바르지 않는 지하철 정보입니다. 호선과 지하철 이름을 다시 확인 해 주세요."
+}
+```
 
 
 * 서버 내부 에러 header statusCode : 500
