@@ -18,8 +18,7 @@
 * [GET - 지하철 정보 불러오기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%A7%80%ED%95%98%EC%B2%A0-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0-(%EC%98%81%ED%9B%88))
 
 ### 검색 및 정렬
-* [GET - 최애 장소 조회하기/전체 (준엽)] (https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%B5%9C%EC%95%A0%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0---%EC%A0%84%EC%B2%B4-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C-(%ED%99%8D%EC%A4%80%EC%97%BD))
-
+* [GET - 최애 장소 조회하기/전체 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%B5%9C%EC%95%A0%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0---%EC%A0%84%EC%B2%B4-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C-(%ED%99%8D%EC%A4%80%EC%97%BD))
 
 ### place 게시물 관리
 
