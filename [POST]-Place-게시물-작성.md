@@ -25,19 +25,20 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 | name | 데이터타입            | 설명 |
 | ------ | -------------------- |  ----|
 |  image   | file(JPG, JPEG, PNG) | 이미지 파일 (array 10개까지 )
-|placeIdx |INTEGER |  장소ID ( 기본키 
+|placeIdx |NUMBER |  장소ID ( 기본키 
 |title |STRING | 장소 이름 |
 |address |STRING| 장소 주소 |
 |roadAddress |STRING | 장소 도로명 주소|
-|mapx |INTEGER | 네이버 API x좌표|
-|mpay |INTEGER | 네이버 API y좌표
+|mapx |NUMBER | 네이버 API x좌표|
+|mpay |NUMBER | 네이버 API y좌표
 |placeReview | STRING| 장소 리뷰|
 |categoryIdx | INTEGER| 카테고리 아이디 |
-|groupIdx |INTEGER | 그룹 아이디 |
-|tags |INTEGER(Array) | 키워드 태그들 (array )
-|infoTags |INTEGER(Array) | 기본 정보 태그들 (array)
+|groupIdx |NUMBER | 그룹 아이디 |
+|tags |NUMBER(Object Array) | 키워드 태그들 (array )
+|infoTags |NUMBER(Array) | 기본 정보 태그들 (array)
 |subwayName|STRING| 지하철 이름|
-|subwayLine|INTEGER| 지하철 라인 |
+|subwayLine|NUMBER| 지하철 라인 |
+
 
 
 
