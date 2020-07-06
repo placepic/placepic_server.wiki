@@ -12,12 +12,64 @@
 Content-Type: application/json
 token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4giLCJpYXQiOjE1OTM2OTkxODMsImV4cCI6MTU5NjI5MTE4MywiaXNzIjoicGxhY2VwaWMifQ.rmFbeBfviyEzbMlMM4b3bMMiRcNDDbiX8bQtwL_cuN0
 ```
-### 요청 쿼리
+### 요청 쿼리(또는 파라미터)
 | key   | 설명   | 타입   | 비고     |
 | ----- | ------ | ------ | -------- |
-| userIdx | 고유 유저 id값 | INT | NON-NULL |
+| userIdx | 고유 유저 id값 | INT | params |
+| filter | 인증이 됐는지 안됐는지 구별 | STRING | query|
 
-#### 성공
+#### 성공(그룹 인증된 리스트)
+
+* header statusCode: 200
+
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "그룹 리스트 불러오기 성공",
+    "data": {
+        "myGroupList": [
+            {
+                "groupIdx": 1,
+                "groupUserIdx": 3,
+                "userIdx": 3,
+                "state": 0,
+                "part": "sopt",
+                "phoneNumber": "010-9481-0567",
+                "groupName": "group1 Name",
+                "groupImage": "group1 image url",
+                "UserCount": 2,
+                "PostCount": 3
+            },
+            {
+                "groupIdx": 4,
+                "groupUserIdx": 8,
+                "userIdx": 3,
+                "state": 0,
+                "part": "design",
+                "phoneNumber": "010-2222-1111",
+                "groupName": "group4Name",
+                "groupImage": "group4 image url",
+                "UserCount": 1,
+                "PostCount": 0
+            },
+            {
+                "groupIdx": 5,
+                "groupUserIdx": 9,
+                "userIdx": 3,
+                "state": 1,
+                "part": "android",
+                "phoneNumber": "018-1121-1244",
+                "groupName": "group5Name",
+                "groupImage": "group5 image url",
+                "UserCount": 1,
+                "PostCount": 0
+            }
+        ]
+    }
+}
+```
+#### 성공(그룹 인증 대기 리스트)
 
 * header statusCode: 200
 
@@ -26,58 +78,47 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
     "success": true,
     "message": "그룹 리스트 불러오기 성공",
     "data": {
-        "statusWait": [
+        "myGroupList": [
             {
-                "countUser": 3
-            }
-        ],
-        "groupIdx": [
-            {
-                "groupIdx": 1,
-                "groupName" : "group1 Name",
-                "groupImage" : "groupImage",
-                "groupUserCnt" : "3",
-                :groupPostCnt" : "20"
-
-               },
-             {
                 "groupIdx": 2,
-                "groupName" : "group2 Name",
-                "groupImage" : "group2 Image",
-                "groupUserCnt" : "10",
-                :groupPostCnt" : "19"
-
-               },
-
-             {
+                "groupUserIdx": 6,
+                "userIdx": 3,
+                "state": 2,
+                "part": "mutsa",
+                "phoneNumber": "010-1111-111",
+                "groupName": "group2Name",
+                "groupImage": "group2 image url",
+                "UserCount": 0,
+                "PostCount": 0
+            },
+            {
                 "groupIdx": 3,
-                "groupName" : "group3 Name",
-                "groupImage" : "group3 Image",
-                "groupUserCnt" : "41",
-                :groupPostCnt" : "20"
-
-               },
-
-
-                  {
-                "groupIdx": 4,
-                "groupName" : "group4 Name",
-                "groupImage" : "group4 Image",
-                "groupUserCnt" : "20",
-                :groupPostCnt" : "50"
-
-               }
-
-
-
-
-
-              
-            
-          ]
+                "groupUserIdx": 7,
+                "userIdx": 3,
+                "state": 2,
+                "part": "server",
+                "phoneNumber": "010-2222-2222",
+                "groupName": "group3Name",
+                "groupImage": "group3 image url",
+                "UserCount": 0,
+                "PostCount": 0
+            },
+            {
+                "groupIdx": 6,
+                "groupUserIdx": 10,
+                "userIdx": 3,
+                "state": 2,
+                "part": "web",
+                "phoneNumber": "012-2323-2323",
+                "groupName": "group6Name",
+                "groupImage": "group6 image url",
+                "UserCount": 0,
+                "PostCount": 0
+            }
+        ]
+    }
 }
 ```
-
 #### 실패
 
 * 서버 내부 에러 header statusCode: 500
