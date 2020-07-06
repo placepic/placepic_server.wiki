@@ -22,7 +22,7 @@
 * [GET - 네이버 장소 검색 API (준엽)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-NAVER-API-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0-(%ED%99%8D%EC%A4%80%EC%97%BD))
 
 ### 장소 조회
-* [GET - 장소 조회하기/전체 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%B5%9C%EC%95%A0%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0---%EC%A0%84%EC%B2%B4-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C-(%ED%99%8D%EC%A4%80%EC%97%BD))
+* [GET - 장소 조회하기/전체 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0---%EC%A0%84%EC%B2%B4-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C-(%EC%A4%80%EC%97%BD))
 * [GET - 장소 조회하기/특정 장소 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0---%EC%A0%84%EC%B2%B4-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C-(%EC%A4%80%EC%97%BD))
 * [GET - 장소 조회하기/그룹별 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0---%EA%B7%B8%EB%A3%B9%EB%B3%84-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C-(%EC%A4%80%EC%97%BD))
 
