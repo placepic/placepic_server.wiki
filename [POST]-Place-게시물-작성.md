@@ -2,7 +2,7 @@
 
 | 메소드 | 경로                 | 짧은 설명                 |
 | ------ | -------------------- | ------------------------- |
-| POST    | /places | 해당 카테고리 유용한 정보 태그 조회하기  |
+| POST    | /places | place 작성하기 |
 
 ### 카테고리 정보
 | 카테고리 인덱스(Key) | 카테고리 이름(Value)                 |
@@ -22,11 +22,22 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 ```
 
 ### 요청 바디
-| 파라미터name | 데이터타입            |
+| name | 데이터타입            |
 | ------ | -------------------- | 
-|  categoryIdx   | INTEGER | 
+|  image   | file(JPG, JPEG, PNG) | 
+|placeIdx |INTEGER |
+|title |STRING |
+|address |STRING|
+|roadAddress |STRING |
+|mapx | |
+|mpay | |
 | | |
 | | |
+| | |
+| | |
+| | |
+
+
 
 #### 성공 
 * header statusCode : 200 
