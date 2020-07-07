@@ -3,11 +3,11 @@
 
 | 메소드 | 경로 | 설명 |
 |:---:|:---:|:---:|
-| GET | /places/group/:groupIdx/search?query | 검색어 장소 조회 |
+| GET | /places/search/group/:groupIdx?query | 검색어 장소 조회 |
 
 ### 요청 예시
 ```
-{baseURL}/places/group/1/search?query=시래기
+{baseURL}/places/search/group/1?query=시래기
 ```
 ### 요청 헤더
 ```json
