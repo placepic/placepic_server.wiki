@@ -15,7 +15,10 @@
 |  4  | 스터디| 
 |  5  |기타 공간 | 
 
-
+### 요청 URL 예시
+```
+{baseUrl}/tag/1
+```
 
 ### 요청 헤더
 ```json
@@ -38,25 +41,44 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
     "message": "태그 읽어오기 성공",
     "data": [
         {
-            "tagIdx": 6,
+            "tagIdx": 1,
             "tagName": "가성비있는",
             "tagIsBasic": 0,
             "categoryIdx": 1
         },
         {
-            "tagIdx": 7,
+            "tagIdx": 2,
             "tagName": "해장하기좋은",
             "tagIsBasic": 0,
             "categoryIdx": 1
         },
         {
-            "tagIdx": 8,
+            "tagIdx": 3,
             "tagName": "단체석있는",
+            "tagIsBasic": 0,
+            "categoryIdx": 1
+        },
+        {
+            "tagIdx": 4,
+            "tagName": "화장실이쾌적한",
+            "tagIsBasic": 0,
+            "categoryIdx": 1
+        },
+        {
+            "tagIdx": 5,
+            "tagName": "웨이팅이있는",
+            "tagIsBasic": 0,
+            "categoryIdx": 1
+        },
+        {
+            "tagIdx": 6,
+            "tagName": "밥술다되는",
             "tagIsBasic": 0,
             "categoryIdx": 1
         }
     ]
 }
+ 
 ```
 #### 실패 
 
