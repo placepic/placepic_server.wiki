@@ -4,7 +4,7 @@
 >
 > | 메소드 | 경로         | 짧은 설명 |
 > | ------ | ------------ | --------- |
-> | POST   | /auth/groups/:groupIdx/apply |  그룹 신청   |
+> | POST   | /auth/groups/apply/:groupIdx |  그룹 신청   |
 
 ### 요청 헤더
 
