@@ -3,11 +3,11 @@
 
 | 메소드 | 경로 | 설명 |
 |:---:|:---:|:---:|
-| PUT | /groups/:groupIdx/delete | 그룹신청 거절 |
+| PUT | /groups/delete/:groupIdx| 그룹신청 거절 |
 
 ### 요청 예시
 ```
-{baseURL}/groups/5/delete
+{baseURL}/groups/delete/5
 ```
 
 
