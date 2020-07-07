@@ -7,6 +7,9 @@
 | GET | /places/group/:groupIdx?sort=desc&categoryIdx=1&tagIdx=1,3&subwayIdx=1,4,5 | 전체 장소 조회, 필터링(query에 category가 없으면 필터링 무시) |
 
 
+### 요청 예시
+`{baseURL}/places/group/1?sort=desc&categoryIdx=1&tagIdx=1,3&subwayIdx=1,4,5`
+
 ### 요청 헤더
 ```json
 Content-Type: application/json
