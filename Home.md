@@ -19,6 +19,7 @@
 * [DELETE - 그룹신청 거절 (동관)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-(%EA%B4%80%EB%A6%AC%EC%9E%90)-%EA%B7%B8%EB%A3%B9%EC%8B%A0%EC%B2%AD-%EA%B1%B0%EC%A0%88)
 ### 카테고리 & 키워드 & 지하철 조회 
 
+* [GET - 모든 카테고리와 모든 키워드 모든 장소 정보 태그 조회 (영훈)](https://github.com/placepic/placepic_server/wiki/GET---%EB%AA%A8%EB%93%A0-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EC%99%80-%EA%B0%81-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%9E%A5%EC%86%8C-%EC%A0%95%EB%B3%B4-%ED%83%9C%EA%B7%B8-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 * [GET - 카테고리별 유용한 정보 태그 조회 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84-%EC%9C%A0%EC%9A%A9%ED%95%9C-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C-(%EC%98%81%ED%9B%88))
 * [GET - 카테고리별 키워드 태그 조회 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%82%A4%EC%9B%8C%EB%93%9C-%ED%83%9C%EA%B7%B8-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0-(%EC%98%81%ED%9B%88))
 * [GET - 지하철 정보 불러오기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%A7%80%ED%95%98%EC%B2%A0-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0-(%EC%98%81%ED%9B%88))
