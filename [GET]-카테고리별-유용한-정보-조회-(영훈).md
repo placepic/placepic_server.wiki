@@ -11,8 +11,12 @@
 |  2  | 술집| 
 |  3  |카페 | 
 |  4  | 스터디| 
-|  5  |공간 | 
+|  5  |기타 공간 | 
 
+### 요청 URL 예시
+```
+{BaseURL}/tag/1/default
+```
 
 
 ### 요청 헤더
@@ -35,26 +39,37 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
     "message": "태그 읽어오기 성공",
     "data": [
         {
-            "tagIdx": 9,
+            "tagIdx": 7,
+            "tagName": "24시간",
+            "tagIsBasic": 1,
+            "categoryIdx": 1
+        },
+        {
+            "tagIdx": 8,
             "tagName": "남녀분리화장실",
             "tagIsBasic": 1,
             "categoryIdx": 1
         },
         {
-            "tagIdx": 10,
+            "tagIdx": 9,
             "tagName": "내부화장실",
             "tagIsBasic": 1,
             "categoryIdx": 1
         },
         {
+            "tagIdx": 10,
+            "tagName": "브레이크타임",
+            "tagIsBasic": 1,
+            "categoryIdx": 1
+        },
+        {
             "tagIdx": 11,
-            "tagName": "핸드폰충전가능",
+            "tagName": "예약가능한",
             "tagIsBasic": 1,
             "categoryIdx": 1
         }
     ]
-}
-```
+}``
 > 유용한 키워드 태그와 차별점은 "tagIsBasic"(key)의 value값이 다릅니다.  0이면 키워드태그, 1이면 유용한정보 태그입니다.
 
 #### 실패 
