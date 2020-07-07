@@ -4,7 +4,7 @@
 
 | 메소드 | 경로                 | 짧은 설명                 |
 | ------ | -------------------- | ------------------------- |
-| GET    | /auth/groups/:groupIdx/myInfo | 그룹 인증 대기 유저 불러오기  |
+| GET    | /auth/groups/myInfo/:groupIdx | 그룹 인증 대기 유저 불러오기  |
 
 
 
