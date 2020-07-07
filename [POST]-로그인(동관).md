@@ -17,7 +17,7 @@
 
 
 #### 성공
-
+* header statusCode : 200
 ```json
 {
     "success": true,
@@ -30,7 +30,7 @@
 
 #### 실패
 
-* NO_USER
+* NO_USER 
 
 ```json
 {
