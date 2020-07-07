@@ -5,6 +5,10 @@
 |:---:|:---:|:---:|
 | GET | /places/:placeIdx | 특정 장소 조회 |
 
+### 요청 예시
+```
+{baseURL}/places/2
+```
 
 ### 요청 헤더
 ```json
