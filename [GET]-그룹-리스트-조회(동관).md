@@ -19,7 +19,12 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 | filter | 인증이 됐는지 안됐는지 구별 | STRING | query|
 
 #### 성공(그룹 인증된 리스트)
-### **query로 wait를 요청하시면 됩니다 ex) ( {baseUrl}/auth/groups?filter=wait )
+### **query로 wait를 요청하시면 됩니다
+### 요청 예시
+```
+{baseUrl}/auth/groups?filter=wait
+```
+
 ### **state는 INT형으로 0 - 관리자     1 - 일반사용자    2 - 그룹인증대기상태로 구분하시면 됩니다!!**
 
 
