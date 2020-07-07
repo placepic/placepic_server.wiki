@@ -6,6 +6,7 @@
 ### 회원 관리
 * [POST - 로그인 (동관)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8(%EB%8F%99%EA%B4%80))
 * [POST - 회원가입 (동관)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85(%EB%8F%99%EA%B4%80))
+* [GET - 이메일 체크 (준엽)](https://github.com/placepic/placepic_server/wiki/%23%23-%5BGET%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%B2%B4%ED%81%AC-(%EC%A4%80%EC%97%BD))
 
 ### 그룹 관리
 * [POST - 그룹신청 (동관)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EA%B7%B8%EB%A3%B9-%EC%8B%A0%EC%B2%AD(%EB%8F%99%EA%B4%80))
