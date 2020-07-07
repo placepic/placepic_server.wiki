@@ -3,11 +3,11 @@
 
 | 메소드 | 경로 | 설명 |
 |:---:|:---:|:---:|
-| PUT | /groups/:groupIdx/edit | 그룹신청 승인 |
+| PUT | /groups/edit/:groupIdx | 그룹신청 승인 |
 
 ### 요청 예시
 ```
-{baseURL}/groups/5/edit
+{baseURL}/groups/edit/5
 ```
 
 
