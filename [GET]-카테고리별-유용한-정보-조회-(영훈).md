@@ -69,7 +69,8 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
             "categoryIdx": 1
         }
     ]
-}``
+}
+```
 > 유용한 키워드 태그와 차별점은 "tagIsBasic"(key)의 value값이 다릅니다.  0이면 키워드태그, 1이면 유용한정보 태그입니다.
 
 #### 실패 
