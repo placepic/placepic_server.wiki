@@ -8,7 +8,9 @@
 
 
 ### 요청 예시
-`{baseURL}/places/group/1?sort=desc&categoryIdx=1&tagIdx=1,3&subwayIdx=1,4,5`
+```
+{baseURL}/places/group/1?sort=desc&categoryIdx=1&tagIdx=1,3&subwayIdx=1,4,5
+```
 
 ### 요청 헤더
 ```json
