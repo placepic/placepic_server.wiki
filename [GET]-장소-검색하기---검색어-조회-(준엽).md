@@ -5,7 +5,10 @@
 |:---:|:---:|:---:|
 | GET | /places/group/:groupIdx/search?query | 검색어 장소 조회 |
 
-
+### 요청 예시
+```
+{baseURL}/places/group/1/search?query=시래기
+```
 ### 요청 헤더
 ```json
 Content-Type: application/json
