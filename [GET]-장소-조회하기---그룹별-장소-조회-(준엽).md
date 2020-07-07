@@ -116,7 +116,18 @@ token: token
                     "categoryIdx": 1
                 }
             ],
-            "subway": [],
+            "subway": [
+                {
+                    "subwayIdx": 1,
+                    "subwayLine": 4,
+                    "subwayName": "금정"
+                },
+                {
+                    "subwayIdx": 2,
+                    "subwayLine": 2,
+                    "subwayName": "신대방"
+                },
+            ],
             "user": {
                 "userIdx": 3,
                 "userName": "최영훈",
