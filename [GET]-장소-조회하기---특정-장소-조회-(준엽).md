@@ -129,7 +129,7 @@ token: token
 * 서버 내부 에러
 ```json
 {
-    "status": 600,
-    "message": "데이터베이스 에러"
+    "status": 500,
+    "message": "내부 서버 에러"
 }
 ```
