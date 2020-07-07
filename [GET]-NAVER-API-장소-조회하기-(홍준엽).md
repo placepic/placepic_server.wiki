@@ -5,7 +5,10 @@
 |:---:|:---:|:---:|
 | GET | /search/place/:groupIdx?query=김밥천 | Naver API를 이용한 장소 검색 |
 
-
+### 요청 예시
+```
+{baseURL}/search/place/1?query=김밥천
+```
 ### 요청 헤더
 ```json
 Content-Type: application/json
