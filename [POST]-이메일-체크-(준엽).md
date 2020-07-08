@@ -23,8 +23,9 @@
 {
     "status": 200,
     "success": true,
+    "message": "회원 가입이 가능한 아이디입니다.",
     "data": {
-        "email": "email@gmail.com"
+        "email": "sadfasdf"
     }
 }
 ```
