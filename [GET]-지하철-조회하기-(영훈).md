@@ -7,7 +7,7 @@
 
 |설명|뷰 이미지|
 |--|--|
-| 지하철 조회하기 |https://github.com/placepic/placepic_server/blob/master/public/images/issue6.png|
+| 지하철 조회하기 |![subway](https://github.com/placepic/placepic_server/blob/master/public/images/issue6.png)|
 
 ### 요청 헤더
 ```json
