@@ -24,7 +24,7 @@
 #### 성공   
 * statuscode 201
 ```json
-{
+{   "statusCode" : 201,
     "success": true,
     "message": "내 그룹 대기유저 승인 성공"
 }
