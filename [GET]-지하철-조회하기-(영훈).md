@@ -4,6 +4,11 @@
 | 메소드 | 경로                 | 짧은 설명                 |
 | ------ | -------------------- | ------------------------- |
 | GET    | /subway/ | 모든 지하철 정보 |
+
+|설명|뷰 이미지|
+|--|--|
+| 지하철 조회하기 |https://github.com/placepic/placepic_server/blob/master/public/images/issue6.png|
+
 ### 요청 헤더
 ```json
 Content-Type: application/json
