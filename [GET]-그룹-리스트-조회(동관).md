@@ -132,7 +132,6 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 }
 ```
 
-```
 #### 성공(신청가능 그룹 목록 불러오기)
 
 * header statusCode: 200
