@@ -6,6 +6,9 @@
 > | ------ | ------------ | --------- |
 > | POST   | /auth/groups | 그룹 리스트 조회    |
 
+### 해당 뷰
+![회원가입 뷰](https://github.com/placepic/placepic_server/blob/master/public/images/groupListView.PNG)
+
 ### 요청 헤더
 
 ```json
