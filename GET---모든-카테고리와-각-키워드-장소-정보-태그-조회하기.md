@@ -4,6 +4,12 @@
 | ------ | -------------------- | ------------------------- |
 | GET    | /category/all | 모든 카테고리, 키워드, 장소 정보 태그, 조회하기  |
 
+### 뷰 (Figma) 캡쳐
+|main View|![main](https://github.com/placepic/placepic_server/blob/master/public/images/issue60Main.png)|
+|keyword Tab|![keyword](https://github.com/placepic/placepic_server/blob/master/public/images/60-keyword.png)|
+|feacture|![feacture](https://github.com/placepic/placepic_server/blob/master/public/images/issue60-feacture.png)|
+
+
 ### 카테고리 정보
 | 카테고리 인덱스(Key) | 카테고리 이름(Value)                 |
 | ------ | -------------------- | 
