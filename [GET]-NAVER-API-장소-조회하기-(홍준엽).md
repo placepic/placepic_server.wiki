@@ -2,7 +2,7 @@
 > 준엽 - `ISSUE #29`
 
 ### 
-![check email image](https://github.com/placepic/placepic_server/tree/master/public/images/signin_1.png)
+![check email image](https://github.com/placepic/placepic_server/blob/master/public/images/sigin_1.png)
 
 | 메소드 | 경로 | 설명 |
 |:---:|:---:|:---:|
