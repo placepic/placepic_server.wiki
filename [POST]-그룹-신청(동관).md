@@ -32,6 +32,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 
 ```json
 {
+    "statusCode" : 201,
     "success": true,
     "message": "그룹 신청 성공",
     "data": {
