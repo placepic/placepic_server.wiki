@@ -16,8 +16,11 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 
 | key      | 설명     | 타입   | 비고 |
 | -------- | -------- | ------ | ---- |
-| userIdx   | 고유 유저 번호   | INT |      |
-
+| userIdx   | 고유 유저 번호   | INT |   토큰값만 전달해주시면 됩니다   |
+### 요청 예시
+```
+{baseUrl}/auth/groups/apply/4
+```
 
 ### 응답 바디
 
