@@ -6,6 +6,9 @@
 > | ------ | ------------ | --------- |
 > | POST   | /auth/groups/apply/:groupIdx |  그룹 신청   |
 
+### 해당 뷰
+![그룹 신청](https://github.com/placepic/placepic_server/blob/master/public/images/groupListView.PNG)
+
 ### 요청 헤더
 
 ```json
