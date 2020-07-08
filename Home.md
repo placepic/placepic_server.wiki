@@ -1,7 +1,7 @@
 # baseURI: 3.34.209.95:3000
 
 ### API 명세서 예시
-* [GET - 명세서 예시 (영훈) ](https://github.com/placepic/placepic_server/wiki/%EC%98%88%EC%8B%9C)
+* [POST - 명세서 예시 (영훈) ](https://github.com/placepic/placepic_server/wiki/%EC%98%88%EC%8B%9C)
 
 ### 회원 관리
 * [GET - 이메일 체크 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%B2%B4%ED%81%AC-(%EC%A4%80%EC%97%BD))
