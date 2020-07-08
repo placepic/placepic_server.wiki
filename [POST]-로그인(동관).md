@@ -6,6 +6,8 @@
 > | ------ | ------------ | --------- |
 > | POST   | /auth/signin | 로그인    |
 
+### 해당 뷰
+![로그인 뷰](https://github.com/placepic/placepic_server/blob/master/public/images/signInView.PNG)
 ### 요청 예시
 ```
 {baseURL}/auth/signin
