@@ -22,7 +22,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 {baseUrl}/auth/groups/apply/4
 ```
 
-### 응답 바디
+### 요청 바디
 
 | key      | 설명     | 타입   | 비고 |
 | -------- | -------- | ------ | ---- |
