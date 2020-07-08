@@ -36,14 +36,13 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 |address |STRING| 장소 주소 |
 |roadAddress |STRING | 장소 도로명 주소|
 |mapx |NUMBER | 네이버 API x좌표|
-|mpay |NUMBER | 네이버 API y좌표
+|mapx |NUMBER | 네이버 API y좌표
 |placeReview | STRING| 장소 리뷰|
 |categoryIdx |NUMBER| 카테고리 아이디 |
 |groupIdx |NUMBER | 그룹 아이디 |
-|tags |NUMBER(Object Array) | 키워드 태그들 (array )
+|tags |NUMBER(Array) | 키워드 태그들 (array )
 |infoTags |NUMBER(Array) | 기본 정보 태그들 (array)
 |subwayName|STRING| 지하철 이름|
-|subwayLine|NUMBER| 지하철 라인 |
 
 
 
