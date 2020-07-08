@@ -23,9 +23,10 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 
 
 #### 성공 
-* statusCode : 201
+* statusCode : 200
 ```json
-{
+{   
+    "statusCode": 200,
     "success": true,
     "message": "내 그룹 대기유저 불러오기 성공",
     "data": {
