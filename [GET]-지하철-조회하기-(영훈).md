@@ -24,73 +24,43 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
     "message": "지하철 조회 성공",
     "data": [
         {
-            "subwayName": "금정",
+            "subwayName": "금정역",
             "subwayLine": [
                 4,
                 1
             ]
         },
         {
-            "subwayName": "신대방",
+            "subwayName": "신대방역",
             "subwayLine": [
                 2
             ]
         },
         {
-            "subwayName": "용마산",
+            "subwayName": "용마산역",
             "subwayLine": [
                 7
             ]
         },
         {
-            "subwayName": "강변",
+            "subwayName": "강변역",
             "subwayLine": [
                 2
             ]
         },
+               .
+               .
+               .             
+               .
+               .
         {
-            "subwayName": "잠실나루",
-            "subwayLine": [
-                2
-            ]
-        },
-        {
-            "subwayName": "잠실",
-            "subwayLine": [
-                2,
-                8
-            ]
-        },
-        {
-            "subwayName": "잠실새내",
-            "subwayLine": [
-                2
-            ]
-        },
-           .
-           .
-           .
-           .
-        {
-            "subwayName": "종각",
-            "subwayLine": [
-                1
-            ]
-        },
-        {
-            "subwayName": "화계",
+            "subwayName": "삼양역",
             "subwayLine": [
                 21
             ]
         },
         {
-            "subwayName": "삼양",
-            "subwayLine": [
-                21
-            ]
-        },
-        {
-            "subwayName": "가좌",
+            "subwayName": "가좌역",
             "subwayLine": [
                 14
             ]
