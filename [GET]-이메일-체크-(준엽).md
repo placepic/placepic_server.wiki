@@ -11,6 +11,13 @@
 {baseURL}/auth/checkemail
 ```
 
+### 요청 바디
+```json
+{
+    "email": "test"
+}
+```
+
 #### 성공
 * header statusCode : 200
 ```json
