@@ -1,7 +1,7 @@
 ## [GET] NAVER API 장소 조회하기 (홍준엽)
 > 준엽 - `ISSUE #29`
 
-<img src="https://github.com/placepic/placepic_server/blob/master/public/images/sigin_1.png" width="200" />
+<img src="https://github.com/placepic/placepic_server/blob/master/public/images/sigin_1.png" width="300" />
 
 | 메소드 | 경로 | 설명 |
 |:---:|:---:|:---:|
