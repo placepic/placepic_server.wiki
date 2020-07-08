@@ -4,6 +4,10 @@
 | ------ | -------------------- | ------------------------- |
 | GET    | /tag/:categoryIdx/default | 해당 카테고리 유용한 정보 태그 조회하기  |
 
+|기능|뷰 이미지|
+|---|----|
+|유용한 정보 탭|![feacture](https://github.com/placepic/placepic_server/blob/master/public/images/issue37.png)|
+
 ### 카테고리 정보
 | 카테고리 인덱스(Key) | 카테고리 이름(Value)                 |
 | ------ | -------------------- | 
