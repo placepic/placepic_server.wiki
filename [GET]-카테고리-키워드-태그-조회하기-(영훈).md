@@ -6,9 +6,10 @@
 | ------ | -------------------- | ------------------------- |
 | GET    | /tag/:categoryIdx | 해당 카테고리 키워드 태그 조회하기  |
 
+> 이미지는 장소정보 태그지만.. keyword와 같은 뷰
 |상세 설명| 기능 이름|
 |----|----|
-|keyword|![Keyword](https://github.com/placepic/placepic_server/blob/master/public/images/60-keyword.png)|
+|keyword|![Keyword](https://github.com/placepic/placepic_server/raw/master/public/images/issue37.png)|
 
 ### 카테고리 정보
 
