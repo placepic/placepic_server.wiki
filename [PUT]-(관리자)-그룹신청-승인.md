@@ -5,6 +5,10 @@
 |:---:|:---:|:---:|
 | PUT | /groups/edit/:groupIdx | 그룹신청 승인 |
 
+### 해당 뷰
+![그룹신청 승인](https://github.com/placepic/placepic_server/blob/master/public/images/groupAllowView.PNG)
+
+
 ### 요청 예시
 ```
 {baseURL}/groups/edit/5
