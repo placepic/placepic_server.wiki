@@ -2,7 +2,7 @@
 
 | 메소드 | 경로                 | 짧은 설명                 |
 | ------ | -------------------- | ------------------------- |
-| GET    | /tag/:categoryIdx/default | 해당 카테고리 유용한 정보 태그 조회하기  |
+| GET    | /tag/default/:categoryIdx | 해당 카테고리 유용한 정보 태그 조회하기  |
 
 |기능|뷰 이미지|
 |---|----|
@@ -19,7 +19,7 @@
 
 ### 요청 URL 예시
 ```
-{BaseURL}/tag/1/default
+{BaseURL}/tag/default/1
 ```
 
 
