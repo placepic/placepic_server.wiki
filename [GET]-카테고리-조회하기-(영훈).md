@@ -1,9 +1,12 @@
-## [GET] 카테고리 조회하기 (영훈)
 > 영훈 - `Issue #17`
 
 | 메소드 | 경로                 | 짧은 설명                 |
 | ------ | -------------------- | ------------------------- |
 | GET    | /category/ | 모든 카테고리 불러오기 |
+
+|이름|뷰 이미지|
+|--|--|
+|category|![category](https://github.com/placepic/placepic_server/blob/master/public/images/issue17.png)|
 
 ### 카테고리 정보
 | 카테고리 인덱스(Key) | 카테고리 이름(Value)                 |
