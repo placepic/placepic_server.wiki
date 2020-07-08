@@ -38,7 +38,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 |mapx |NUMBER | 네이버 API x좌표|
 |mpay |NUMBER | 네이버 API y좌표
 |placeReview | STRING| 장소 리뷰|
-|categoryIdx | INTEGER| 카테고리 아이디 |
+|categoryIdx |NUMBER| 카테고리 아이디 |
 |groupIdx |NUMBER | 그룹 아이디 |
 |tags |NUMBER(Object Array) | 키워드 태그들 (array )
 |infoTags |NUMBER(Array) | 기본 정보 태그들 (array)
