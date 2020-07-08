@@ -16,7 +16,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 | key   | 설명   | 타입   | 비고     |
 | ----- | ------ | ------ | ------ |
 | userIdx | 고유 유저 id값 | INT | params |
-| filter | query로 넣어주시면 됩니당 | STRING | (내그룹,승인대기,신청가능)|
+| filter | query | STRING | (내그룹,승인대기,신청가능)|
 
 #### 성공(그룹 인증된 리스트)
 ### **query로 wait 또는 apply를 요청하시면 됩니다
