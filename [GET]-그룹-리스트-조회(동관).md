@@ -142,17 +142,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
     "success": true,
     "message": "그룹 리스트 불러오기 성공",
     "data": {
-        "myGroupList": [
-            {
-                "groupIdx": null,
-                "groupName": null,
-                "groupImage": null,
-                "memberCount": null,
-                "placeCount": 0,
-                "UserCount": 0,
-                "PostCount": 0
-            }
-        ]
+        "myGroupList": []
     }
 }
 ```
