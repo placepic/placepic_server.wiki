@@ -1,6 +1,9 @@
 ## [GET] NAVER API 장소 조회하기 (홍준엽)
 > 준엽 - `ISSUE #29`
 
+### 
+![check email image](https://github.com/placepic/placepic_server/tree/master/public/images/signin_1.png)
+
 | 메소드 | 경로 | 설명 |
 |:---:|:---:|:---:|
 | GET | /search/place/:groupIdx?query=김밥천 | Naver API를 이용한 장소 검색 |
