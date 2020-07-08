@@ -6,6 +6,10 @@
 > | ------ | ------------ | --------- |
 > | POST   | /auth/signup | 회원가입  |
 
+### 해당 뷰
+![회원가입 뷰](https://github.com/placepic/placepic_server/blob/master/public/images/signupView.PNG)
+
+
 ### 요청 예시
 ```
 {baseURL}/auth/signup
