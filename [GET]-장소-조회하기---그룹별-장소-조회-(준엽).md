@@ -1,8 +1,8 @@
 ## [GET] 장소 조회하기 - 그룹별 장소 조회 (준엽)
 > 준엽 - `ISSUE #24`
 <img src="https://github.com/placepic/placepic_server/blob/master/public/images/placelist.png" width="300" />
+<br/>
 
-<br />
 | 메소드 | 경로 | 설명 |
 |:---:|:---:|:---:|
 | GET | /places/group/:groupIdx | 그룹별 전체 장소 조회 |
