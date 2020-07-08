@@ -14,7 +14,7 @@
 ### 요청 바디
 ```json
 {
-    "email": "test"
+    "email": "test@gmail.com"
 }
 ```
 
