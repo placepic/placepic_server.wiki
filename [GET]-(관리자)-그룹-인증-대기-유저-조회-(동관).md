@@ -25,65 +25,63 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 #### 성공 
 * statusCode : 200
 ```json
-{   
-    "statusCode": 200,
+{
+    "status": 200,
     "success": true,
     "message": "내 그룹 대기유저 불러오기 성공",
-    "data": {
-        "waitUserList": [
-            {
-                "userIdx": 3,
-                "groupUserIdx": 7,
-                "groupIdx": 3,
-                "state": 2,
-                "part": "server",
-                "phoneNumber": "010-2222-2222",
-                "email": "test",
-                "password": "308b6272c99301f127f31f7d2bbe2b2f1cbac57c5bb601f6750c580679530c08",
-                "salt": "32dcbc198a7c8c05b7a7eebdf16f3f6dc75bc75846bbc8e1d0ef53f8668ececf",
-                "profileImageUrl": null,
-                "userName": "최영훈",
-                "gender": 0,
-                "profileThumbNailImageUrl": null,
-                "userCreatedAt": "0000-00-00 00:00:00",
-                "userBirth": "19950327"
-            },
-            {
-                "userIdx": 5,
-                "groupUserIdx": 11,
-                "groupIdx": 3,
-                "state": 2,
-                "part": "python",
-                "phoneNumber": "010-1111-1111",
-                "email": "test2",
-                "password": "e2;3jaejf3jesafksdl;f",
-                "salt": "3ij;2i4j3rklafdasfafewifj",
-                "profileImageUrl": null,
-                "userName": "이한나",
-                "gender": 1,
-                "profileThumbNailImageUrl": null,
-                "userCreatedAt": "0000-00-00 00:00:00",
-                "userBirth": "1992.12.12"
-            },
-            {
-                "userIdx": 6,
-                "groupUserIdx": 12,
-                "groupIdx": 3,
-                "state": 2,
-                "part": "frontEnd",
-                "phoneNumber": "010-2222-2222",
-                "email": "test3",
-                "password": "dfef234324iaj;iojefiejaf;jfdskfasf",
-                "salt": "111211213232ieji",
-                "profileImageUrl": "",
-                "userName": "유희수",
-                "gender": 1,
-                "profileThumbNailImageUrl": null,
-                "userCreatedAt": "0000-10-00 00:00:00",
-                "userBirth": "1997.11.11"
-            }
-        ]
-    }
+    "data": [
+        {
+            "userIdx": 3,
+            "groupUserIdx": 7,
+            "groupIdx": 3,
+            "state": 2,
+            "part": "플픽서버파트",
+            "phoneNumber": "010-9481-0567",
+            "email": "test",
+            "password": "308b6272c99301f127f31f7d2bbe2b2f1cbac57c5bb601f6750c580679530c08",
+            "salt": "32dcbc198a7c8c05b7a7eebdf16f3f6dc75bc75846bbc8e1d0ef53f8668ececf",
+            "profileImageUrl": "https://user-images.githubusercontent.com/61861809/86873001-6b317280-c118-11ea-941c-731a60d322dd.png",
+            "userName": "최영훈",
+            "gender": 0,
+            "profileThumbNailImageUrl": null,
+            "userCreatedAt": 0,
+            "userBirth": "19950327"
+        },
+        {
+            "userIdx": 6,
+            "groupUserIdx": 12,
+            "groupIdx": 3,
+            "state": 2,
+            "part": "플픽디자인파트",
+            "phoneNumber": "010-2222-2222",
+            "email": "test3",
+            "password": "dfef234324iaj;iojefiejaf;jfdskfasf",
+            "salt": "111211213232ieji",
+            "profileImageUrl": "https://user-images.githubusercontent.com/61861809/86873073-91efa900-c118-11ea-9336-5c376a6073c5.png",
+            "userName": "유희수",
+            "gender": 1,
+            "profileThumbNailImageUrl": null,
+            "userCreatedAt": 1000000000,
+            "userBirth": "1997.11.11"
+        },
+        {
+            "userIdx": 3,
+            "groupUserIdx": 17,
+            "groupIdx": 3,
+            "state": 2,
+            "part": "26기 d2d2d1",
+            "phoneNumber": "010-9481-05671",
+            "email": "test",
+            "password": "308b6272c99301f127f31f7d2bbe2b2f1cbac57c5bb601f6750c580679530c08",
+            "salt": "32dcbc198a7c8c05b7a7eebdf16f3f6dc75bc75846bbc8e1d0ef53f8668ececf",
+            "profileImageUrl": "https://user-images.githubusercontent.com/61861809/86873001-6b317280-c118-11ea-941c-731a60d322dd.png",
+            "userName": "최영훈",
+            "gender": 0,
+            "profileThumbNailImageUrl": null,
+            "userCreatedAt": 0,
+            "userBirth": "19950327"
+        }
+    ]
 }
 ```
 #### 실패 
