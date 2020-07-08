@@ -5,6 +5,8 @@
 |:---:|:---:|:---:|
 | GET | /places/search/group/:groupIdx?query | 검색어 장소 조회 |
 
+### 해당 뷰 없음
+
 ### 요청 예시
 ```
 {baseURL}/places/search/group/1?query=시래기
