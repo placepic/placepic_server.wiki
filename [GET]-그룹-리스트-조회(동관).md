@@ -14,7 +14,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 ```
 ### 요청 쿼리(또는 파라미터)
 | key   | 설명   | 타입   | 비고     |
-| ----- | ------ | ------ | ------|
+| ----- | ------ | ------ | ------ |
 | userIdx | 고유 유저 id값 | INT | params |
 | filter | query로 넣어주시면 됩니당 | STRING | (내그룹,승인대기,신청가능)|
 
