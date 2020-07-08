@@ -34,11 +34,11 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 
 #### 성공
 
-* header statusCode: 201
+* header statusCode: 200
 
 ```json
 {
-    "statusCode" : 201,
+    "statusCode" : 200,
     "success": true,
     "message": "그룹 신청 성공",
     "data": {
