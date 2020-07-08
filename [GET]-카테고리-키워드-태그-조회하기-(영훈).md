@@ -6,7 +6,12 @@
 | ------ | -------------------- | ------------------------- |
 | GET    | /tag/:categoryIdx | 해당 카테고리 키워드 태그 조회하기  |
 
+|상세 설명| 기능 이름|
+|----|----|
+|keyword|![Keyword](https://github.com/placepic/placepic_server/blob/master/public/images/60-keyword.png)|
+
 ### 카테고리 정보
+
 | 카테고리 인덱스(Key) | 카테고리 이름(Value)                 |
 | ------ | -------------------- | 
 |  1   | 맛집 | 
