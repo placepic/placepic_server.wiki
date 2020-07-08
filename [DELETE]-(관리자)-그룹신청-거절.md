@@ -26,10 +26,10 @@
 | userIdx | 유저 고유 번호 | INT |  |
 
 #### 성공   
-* statuscode 201
+* statuscode 200
 ```json
 {   
-    "statusCode" : 201,
+    "statusCode" : 200,
     "success": true,
     "message": "내 그룹 대기유저 거절 성공"
 }
