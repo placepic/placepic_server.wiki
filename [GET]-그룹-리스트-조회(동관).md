@@ -1,4 +1,4 @@
-## [GET] 그룹 리스트 조회 (동관)
+````## [GET] 그룹 리스트 조회 (동관)
 
 > - 동관`Issue #18`
 >
@@ -14,15 +14,16 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 ```
 ### 요청 쿼리(또는 파라미터)
 | key   | 설명   | 타입   | 비고     |
-| ----- | ------ | ------ | -------- |
+| ----- | ------ | ------ | ----------------- |
 | userIdx | 고유 유저 id값 | INT | params |
-| filter | 인증이 됐는지 안됐는지 구별 | STRING | query|
+| filter | query로 넣어주시면 됩니당 | STRING | 그룹리스트를 보여줄때 내 그룹, 승인대기 그룹, 신청할 그룹 api를 나눠놨습니다|
 
 #### 성공(그룹 인증된 리스트)
-### **query로 wait를 요청하시면 됩니다
+### **query로 wait 또는 apply를 요청하시면 됩니다
 ### 요청 예시
 ```
-{baseUrl}/auth/groups?filter=wait
+{baseUrl}/auth/groups?filter=wait  (승인대기중 그룹목록)
+{baseUrl}/auth/groups?filter=apply (신청가능한 그룹목록)
 ```
 
 ### **state는 INT형으로 0 - 관리자     1 - 일반사용자    2 - 그룹인증대기상태로 구분하시면 됩니다!!**
