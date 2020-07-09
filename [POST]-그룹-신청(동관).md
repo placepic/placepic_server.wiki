@@ -38,9 +38,13 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 
 ```json
 {
-    "statusCode" : 200,
+    "status": 200,
     "success": true,
-    "message": "그룹 신청 성공"
+    "message": "그룹 신청 성공",
+    "data": {
+        "groupName": "group5Name",
+        "groupImage": "https://user-images.githubusercontent.com/61861809/86872667-cf076b80-c117-11ea-9e63-a5ab1b4efbf6.png"
+    }
 }
 ```
 
