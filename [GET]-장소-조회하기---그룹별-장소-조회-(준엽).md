@@ -54,10 +54,7 @@ token: token
 | subway | 장소 지하철 객체 배열 | Array |  |
 | subwayIdx | 장소 지하철 index | Number |  |
 | subwayName | 장소 지하철 이름 | String | |
-| subwayLine | 장소 지하철 호선 객체 배열 | Array |  |
-| subwayLineIdx | 장소 지하철 호선 index | Number |  |
-| subwayLineNumber | 장소 지하철 호선 번호 | Number |  |
-| subwayLineName | 장소 지하철 호선 이름 | String |  |
+| subwayLine | 장소 지하철 호선 배열 | Number[] |  |
 | user | 작성자 정보 | Object |  |
 | userIdx | 작성자 index | Number |  |
 | userName | 작성자 이름 | String |  |
@@ -131,37 +128,17 @@ token: token
                     "subwayIdx": 38,
                     "subwayName": "신촌역",
                     "subwayLine": [
-                        {
-                            "subwayLineIdx": 57,
-                            "subwayLineNumber": 2,
-                            "subwayLineName": "2호선"
-                        },
-                        {
-                            "subwayLineIdx": 58,
-                            "subwayLineNumber": 14,
-                            "subwayLineName": "경의중앙선"
-                        }
+                        2,
+                        14
                     ]
                 },
                 {
                     "subwayIdx": 37,
                     "subwayName": "홍대입구역",
                     "subwayLine": [
-                        {
-                            "subwayLineIdx": 54,
-                            "subwayLineNumber": 2,
-                            "subwayLineName": "2호선"
-                        },
-                        {
-                            "subwayLineIdx": 55,
-                            "subwayLineNumber": 14,
-                            "subwayLineName": "경의중앙선"
-                        },
-                        {
-                            "subwayLineIdx": 56,
-                            "subwayLineNumber": 16,
-                            "subwayLineName": "공항철도"
-                        }
+                        2,
+                        14,
+                        16
                     ]
                 }
             ],
@@ -175,97 +152,6 @@ token: token
                 "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594283106311.png",
                 "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594283106322.jpeg"
             ]
-        },
-        {
-            "placeIdx": 2,
-            "placeName": "place2 name",
-            "placeAddress": "place2 address",
-            "placeRoadAddress": "place2 road address",
-            "placeMapX": 1,
-            "placeMapY": 1,
-            "placeCreatedAt": 1593713473,
-            "placeUpdatedAt": 1593713473,
-            "placeReview": "place2 review!!",
-            "category": {
-                "categoryIdx": 3,
-                "categoryName": "카페"
-            },
-            "groupIdx": 1,
-            "placeViews": 1,
-            "tag": [],
-            "subway": [
-                {
-                    "subwayIdx": 1,
-                    "subwayName": "금정역",
-                    "subwayLine": [
-                        {
-                            "subwayLineIdx": 1,
-                            "subwayLineNumber": 4,
-                            "subwayLineName": "4호선"
-                        },
-                        {
-                            "subwayLineIdx": 2,
-                            "subwayLineNumber": 1,
-                            "subwayLineName": "1호선"
-                        }
-                    ]
-                },
-                {
-                    "subwayIdx": 2,
-                    "subwayName": "신대방역",
-                    "subwayLine": [
-                        {
-                            "subwayLineIdx": 3,
-                            "subwayLineNumber": 2,
-                            "subwayLineName": "2호선"
-                        }
-                    ]
-                },
-                {
-                    "subwayIdx": 3,
-                    "subwayName": "용마산역",
-                    "subwayLine": [
-                        {
-                            "subwayLineIdx": 4,
-                            "subwayLineNumber": 7,
-                            "subwayLineName": "7호선"
-                        }
-                    ]
-                }
-            ],
-            "user": {
-                "userIdx": 2,
-                "userName": "김동관",
-                "email": "sunilair@naver.com",
-                "profileURL": ""
-            },
-            "imageUrl": []
-        },
-        {
-            "placeIdx": 445419356306,
-            "placeName": "place1 name",
-            "placeAddress": "place1 address",
-            "placeRoadAddress": "place1 road address",
-            "placeMapX": 445419,
-            "placeMapY": 356306,
-            "placeCreatedAt": 1593710000,
-            "placeUpdatedAt": 1593710000,
-            "placeReview": "place1 review!!",
-            "category": {
-                "categoryIdx": 1,
-                "categoryName": "맛집"
-            },
-            "groupIdx": 1,
-            "placeViews": 1,
-            "tag": [],
-            "subway": [],
-            "user": {
-                "userIdx": 2,
-                "userName": "김동관",
-                "email": "sunilair@naver.com",
-                "profileURL": ""
-            },
-            "imageUrl": []
         }
     ]
 }
