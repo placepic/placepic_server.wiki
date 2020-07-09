@@ -42,3 +42,12 @@
     "message": "서버 내부 에러"
 }
 ```
+* NULL_VALUE 
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다"
+}
+```
