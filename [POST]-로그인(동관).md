@@ -44,4 +44,23 @@
 }
 ```
 
+* NULL_VALUE 
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다"
+}
+```
+
+* MISS_MATCH_PW
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "비밀번호가 맞지 않습니다."
+}
+```
 ------
