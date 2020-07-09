@@ -60,4 +60,27 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 }
 ```
 
+
+* CALL_GROUP_FAIL
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "해당 그룹이 존재하지 않습니다."
+}
+```
+
+
+* ALREADY_GROUP_USER
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "이미 가입된 그룹입니다."
+}
+```
+
+
 ------
