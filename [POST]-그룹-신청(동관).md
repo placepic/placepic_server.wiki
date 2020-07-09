@@ -40,12 +40,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 {
     "statusCode" : 200,
     "success": true,
-    "message": "그룹 신청 성공",
-    "data": {
-        "userIdx": 3,
-        "groupIdx": "2",
-        "userPart": "26기 server파트"
-    }
+    "message": "그룹 신청 성공"
 }
 ```
 
