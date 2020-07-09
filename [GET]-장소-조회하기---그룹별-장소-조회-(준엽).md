@@ -51,10 +51,13 @@ token: token
 | tagIdx | 장소 태그 index | Number |  |
 | tagName | 장소 태그 이름 | String |  |
 | tagIsBasic | 키워드 flag | Number | 0 or 1 |
-| subway | 장소 지하철 객체 | Object |  |
+| subway | 장소 지하철 객체 배열 | Array |  |
 | subwayIdx | 장소 지하철 index | Number |  |
-| subwayLine | 장소 지하철 호선 number | Number |  |
 | subwayName | 장소 지하철 이름 | String | |
+| subwayLine | 장소 지하철 호선 객체 배열 | Array |  |
+| subwayLineIdx | 장소 지하철 호선 index | Number |  |
+| subwayLineNumber | 장소 지하철 호선 번호 | Number |  |
+| subwayLineName | 장소 지하철 호선 이름 | String |  |
 | user | 작성자 정보 | Object |  |
 | userIdx | 작성자 index | Number |  |
 | userName | 작성자 이름 | String |  |
@@ -76,8 +79,8 @@ token: token
             "placeRoadAddress": "서울특별시 마포구 백범로 28 제2서강빌",
             "placeMapX": 306286,
             "placeMapY": 550517,
-            "placeCreatedAt": 1594044454,
-            "placeUpdatedAt": 1594044454,
+            "placeCreatedAt": 1594283107,
+            "placeUpdatedAt": 1594283107,
             "placeReview": "아니 난 여기 오늘 못감 ",
             "category": {
                 "categoryIdx": 1,
@@ -125,15 +128,42 @@ token: token
             ],
             "subway": [
                 {
-                    "subwayIdx": 1,
-                    "subwayLine": 4,
-                    "subwayName": "금정"
+                    "subwayIdx": 38,
+                    "subwayName": "신촌역",
+                    "subwayLine": [
+                        {
+                            "subwayLineIdx": 57,
+                            "subwayLineNumber": 2,
+                            "subwayLineName": "2호선"
+                        },
+                        {
+                            "subwayLineIdx": 58,
+                            "subwayLineNumber": 14,
+                            "subwayLineName": "경의중앙선"
+                        }
+                    ]
                 },
                 {
-                    "subwayIdx": 2,
-                    "subwayLine": 2,
-                    "subwayName": "신대방"
-                },
+                    "subwayIdx": 37,
+                    "subwayName": "홍대입구역",
+                    "subwayLine": [
+                        {
+                            "subwayLineIdx": 54,
+                            "subwayLineNumber": 2,
+                            "subwayLineName": "2호선"
+                        },
+                        {
+                            "subwayLineIdx": 55,
+                            "subwayLineNumber": 14,
+                            "subwayLineName": "경의중앙선"
+                        },
+                        {
+                            "subwayLineIdx": 56,
+                            "subwayLineNumber": 16,
+                            "subwayLineName": "공항철도"
+                        }
+                    ]
+                }
             ],
             "user": {
                 "userIdx": 3,
@@ -142,9 +172,74 @@ token: token
                 "profileURL": ""
             },
             "imageUrl": [
-                "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594044445998.png",
-                "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594044446010.jpeg"
+                "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594283106311.png",
+                "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594283106322.jpeg"
             ]
+        },
+        {
+            "placeIdx": 2,
+            "placeName": "place2 name",
+            "placeAddress": "place2 address",
+            "placeRoadAddress": "place2 road address",
+            "placeMapX": 1,
+            "placeMapY": 1,
+            "placeCreatedAt": 1593713473,
+            "placeUpdatedAt": 1593713473,
+            "placeReview": "place2 review!!",
+            "category": {
+                "categoryIdx": 3,
+                "categoryName": "카페"
+            },
+            "groupIdx": 1,
+            "placeViews": 1,
+            "tag": [],
+            "subway": [
+                {
+                    "subwayIdx": 1,
+                    "subwayName": "금정역",
+                    "subwayLine": [
+                        {
+                            "subwayLineIdx": 1,
+                            "subwayLineNumber": 4,
+                            "subwayLineName": "4호선"
+                        },
+                        {
+                            "subwayLineIdx": 2,
+                            "subwayLineNumber": 1,
+                            "subwayLineName": "1호선"
+                        }
+                    ]
+                },
+                {
+                    "subwayIdx": 2,
+                    "subwayName": "신대방역",
+                    "subwayLine": [
+                        {
+                            "subwayLineIdx": 3,
+                            "subwayLineNumber": 2,
+                            "subwayLineName": "2호선"
+                        }
+                    ]
+                },
+                {
+                    "subwayIdx": 3,
+                    "subwayName": "용마산역",
+                    "subwayLine": [
+                        {
+                            "subwayLineIdx": 4,
+                            "subwayLineNumber": 7,
+                            "subwayLineName": "7호선"
+                        }
+                    ]
+                }
+            ],
+            "user": {
+                "userIdx": 2,
+                "userName": "김동관",
+                "email": "sunilair@naver.com",
+                "profileURL": ""
+            },
+            "imageUrl": []
         },
         {
             "placeIdx": 445419356306,
