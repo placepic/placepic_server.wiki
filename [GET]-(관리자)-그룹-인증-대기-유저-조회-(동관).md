@@ -21,6 +21,10 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 | ----- | ------ | ------ | -------- |
 | groupIdx | 그룹 고유번호 | INTEGER | NON-NULL |
 
+### 요청 예시
+```
+{baseURL}/auth/groups/myInfo/10
+```
 
 #### 성공 
 * statusCode : 200
