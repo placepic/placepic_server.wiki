@@ -61,4 +61,15 @@
 }
 ```
 
+
+* DB에러
+
+```json
+{
+    "status": 600,
+    "success": false,
+    "message": "DB에러"
+}
+```
+
 ------
