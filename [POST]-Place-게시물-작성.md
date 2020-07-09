@@ -42,7 +42,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 |groupIdx |NUMBER | 그룹 아이디 |
 |tags |NUMBER(Array) | 키워드 태그들 (array )
 |infoTags |NUMBER(Array) | 기본 정보 태그들 (array)
-|subwayName|STRING| 지하철 이름|
+|subwayIdx|INT| 지하철 Id값|
 
 
 
