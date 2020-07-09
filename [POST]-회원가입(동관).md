@@ -36,10 +36,10 @@
  | 없음   |  2   | 
 ```json
 {   
-    "statusCode" : 201,
+    "statusCode" : 200,
     "message":"회원가입 성공",
     "data":[
-        {
+        {   "statusCode":200,
             "email":"ehdrhks0568@gmail.com",
             "password": "1234",
             "userName":"김동관",
