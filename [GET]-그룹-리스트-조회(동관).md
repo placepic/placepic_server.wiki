@@ -5,6 +5,7 @@
 > | 메소드 | 경로         | 짧은 설명 |
 > | ------ | ------------ | --------- |
 > | GET  | /auth/groups | 그룹 리스트 조회    |
+> | GET  | /auth/groups/apply |     |
 
 ### 해당 뷰
 ![회원가입 뷰](https://github.com/placepic/placepic_server/blob/master/public/images/groupListView.PNG)
@@ -27,8 +28,6 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 ```
 {basaeUrl}/auth/groups (내 그룹목록)
 {baseUrl}/auth/groups?filter=wait  (승인대기중 그룹목록)
-{baseUrl}/auth/groups?filter=apply (신청가능한 그룹목록)
-
 ```
 
 ### **state는 INT형으로 0 --> 관리자     1 --> 일반사용자  ////  2 --> 그룹인증대기상태로 구분하시면 됩니다!!**
