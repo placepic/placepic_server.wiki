@@ -41,46 +41,44 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
     "status": 200,
     "success": true,
     "message": "그룹 리스트 불러오기 성공",
-    "data": {
-        "myGroupList": [
-            {
-                "groupIdx": 1,
-                "groupUserIdx": 3,
-                "userIdx": 3,
-                "state": 0,
-                "part": "sopt",
-                "phoneNumber": "010-9481-0567",
-                "groupName": "group1 Name",
-                "groupImage": "group1 image url",
-                "UserCount": 2,
-                "PostCount": 3
-            },
-            {
-                "groupIdx": 4,
-                "groupUserIdx": 8,
-                "userIdx": 3,
-                "state": 0,
-                "part": "design",
-                "phoneNumber": "010-9481-0567",
-                "groupName": "group4Name",
-                "groupImage": "group4 image url",
-                "UserCount": 1,
-                "PostCount": 0
-            },
-            {
-                "groupIdx": 5,
-                "groupUserIdx": 9,
-                "userIdx": 3,
-                "state": 1,
-                "part": "android",
-                "phoneNumber": "010-9481-0567",
-                "groupName": "group5Name",
-                "groupImage": "group5 image url",
-                "UserCount": 1,
-                "PostCount": 0
-            }
-        ]
-    }
+    "data": [
+        {
+            "groupIdx": 1,
+            "groupUserIdx": 3,
+            "userIdx": 3,
+            "state": 0,
+            "part": "솝트관리자",
+            "phoneNumber": "010-9481-0567",
+            "groupName": "group1 Name",
+            "groupImage": "https://user-images.githubusercontent.com/61861809/86872667-cf076b80-c117-11ea-9e63-a5ab1b4efbf6.png",
+            "UserCount": 2,
+            "PostCount": 3
+        },
+        {
+            "groupIdx": 4,
+            "groupUserIdx": 8,
+            "userIdx": 3,
+            "state": 0,
+            "part": "몽글관리자",
+            "phoneNumber": "010-9481-0567",
+            "groupName": "group4Name",
+            "groupImage": "https://user-images.githubusercontent.com/61861809/86872757-f3634800-c117-11ea-89bd-b36a74659e87.png",
+            "UserCount": 1,
+            "PostCount": 0
+        },
+        {
+            "groupIdx": 3,
+            "groupUserIdx": 9,
+            "userIdx": 3,
+            "state": 1,
+            "part": "솝트서버파트",
+            "phoneNumber": "010-9481-0567",
+            "groupName": "group3Name",
+            "groupImage": "https://user-images.githubusercontent.com/61861809/86872728-e9414980-c117-11ea-8158-f0024cb7360f.png",
+            "UserCount": 1,
+            "PostCount": 0
+        }
+    ]
 }
 ```
 #### 성공(그룹 인증 대기 리스트)
