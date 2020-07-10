@@ -42,6 +42,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
     "message": "지하철 조회 성공",
     "data": [
         {
+            "subwayIdx" : 1,
             "subwayName": "금정역",
             "subwayLine": [
                 4,
@@ -49,18 +50,21 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
             ]
         },
         {
+            "subwayIdx" : 2,
             "subwayName": "신대방역",
             "subwayLine": [
                 2
             ]
         },
         {
+            "subwayIdx" : 3,
             "subwayName": "용마산역",
             "subwayLine": [
                 7
             ]
         },
         {
+            "subwayIdx" : 4,
             "subwayName": "강변역",
             "subwayLine": [
                 2
@@ -72,12 +76,14 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
                .
                .
         {
+            "subwayIdx" : 734,
             "subwayName": "삼양역",
             "subwayLine": [
                 21
             ]
         },
         {
+            "subwayIdx" : 735,
             "subwayName": "가좌역",
             "subwayLine": [
                 14
