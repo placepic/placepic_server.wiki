@@ -31,12 +31,12 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 | name | 데이터타입            | 설명 |
 | ------ | -------------------- |  ----|
 |  image   | file(JPG, JPEG, PNG) | 이미지 파일 (array 10개까지 )
-|placeIdx |NUMBER |  장소ID ( 기본키 
+|**~~placeIdx~~**| **~~NUMBER~~** |  요청 바디에서 제거됨 | 
 |title |STRING | 장소 이름 |
-|address |STRING| 장소 주소 |
-|roadAddress |STRING | 장소 도로명 주소|
+|address |STRING| 장소 주소 (null able) |
+|roadAddress |STRING | 장소 도로명 주소 (null able)|
 |mapx |NUMBER | 네이버 API x좌표|
-|mapx |NUMBER | 네이버 API y좌표
+|mapx |NUMBER | 네이버 API y좌표 |
 |placeReview | STRING| 장소 리뷰|
 |categoryIdx |NUMBER| 카테고리 아이디 |
 |groupIdx |NUMBER | 그룹 아이디 |
