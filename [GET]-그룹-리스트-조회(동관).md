@@ -62,8 +62,8 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
             "phoneNumber": "010-9481-0567",
             "groupName": "group4Name",
             "groupImage": "https://user-images.githubusercontent.com/61861809/86872757-f3634800-c117-11ea-89bd-b36a74659e87.png",
-            "UserCount": 1,
-            "PostCount": 0
+            "userCount": 1,
+            "postCount": 0
         },
         {
             "groupIdx": 3,
@@ -74,8 +74,8 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
             "phoneNumber": "010-9481-0567",
             "groupName": "group3Name",
             "groupImage": "https://user-images.githubusercontent.com/61861809/86872728-e9414980-c117-11ea-8158-f0024cb7360f.png",
-            "UserCount": 1,
-            "PostCount": 0
+            "userCount": 1,
+            "postCount": 0
         }
     ]
 }
