@@ -50,8 +50,8 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
             "phoneNumber": "010-9481-0567",
             "groupName": "group1 Name",
             "groupImage": "https://user-images.githubusercontent.com/61861809/86872667-cf076b80-c117-11ea-9e63-a5ab1b4efbf6.png",
-            "UserCount": 2,
-            "PostCount": 3
+            "userCount": 2,
+            "postCount": 3
         },
         {
             "groupIdx": 4,
