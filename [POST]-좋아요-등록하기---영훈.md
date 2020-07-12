@@ -41,6 +41,14 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 
 #### 실패 
 
+* placeIdx값이 유효하지 않을때
+```
+{
+    "status": 400,
+    "success": false,
+     "message": "유효하지 않는 placeIdx 입니다."
+}
+```
 
 *  이미 좋아요 되어있을때 header statusCode : 400
 ```json
@@ -59,5 +67,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
     "message": "서버 내부 에러"
 }
 ```
+
+
 ------
 
