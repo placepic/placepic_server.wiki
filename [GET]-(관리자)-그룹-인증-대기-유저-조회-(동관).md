@@ -23,7 +23,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 
 ### 요청 예시
 ```
-{baseURL}/auth/groups/myInfo/3
+{baseURL}/auth/admin/groups/3
 ```
 
 #### 성공 
