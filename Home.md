@@ -42,5 +42,6 @@
 * [POST - place 게시물 등록하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-Place-%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%9E%91%EC%84%B1)
 * [POST - 좋아요 등록하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EC%A2%8B%EC%95%84%EC%9A%94-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0---%EC%98%81%ED%9B%88)
 
+* [DELETE - 좋아요 취소하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C---%EC%98%81%ED%9B%88)
 
 
