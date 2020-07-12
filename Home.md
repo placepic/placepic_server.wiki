@@ -47,4 +47,6 @@
 
 * [DELETE - 좋아요 취소하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C---%EC%98%81%ED%9B%88)
 
+* [GET - 좋아요 누른사람 리스트 보기(영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%A2%8B%EC%95%84%EC%9A%94-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0---%EC%98%81%ED%9B%88)
+
 
