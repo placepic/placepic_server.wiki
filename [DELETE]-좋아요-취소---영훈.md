@@ -54,7 +54,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 {
     "status": 400,
     "success": false,
-    "message": "이미 좋아요가 되어있습니다."
+    "message": "좋아요가 없습니다."
 }
 ```
 
