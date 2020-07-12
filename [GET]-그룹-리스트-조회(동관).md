@@ -5,10 +5,10 @@
 > | 메소드 | 경로         | 짧은 설명 |
 > | ------ | ------------ | --------- |
 > | GET  | /auth/groups | 그룹 리스트 조회    |
-> | GET  | /auth/groups/apply |     |
+> | GET  | /auth/groups/apply |신청가능 그룹 조회|
 
 ### 해당 뷰
-![회원가입 뷰](https://github.com/placepic/placepic_server/blob/master/public/images/groupListView.PNG)
+![그룹리스트 조회 뷰](https://github.com/placepic/placepic_server/blob/master/public/images/groupListView.PNG)
 
 ### 요청 헤더
 
@@ -20,14 +20,15 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 | key   | 설명   | 타입   | 비고     |
 | ----- | ------ | ------ | ------ |
 | userIdx | 고유 유저 id값 | INT | params |
-| filter | query값을 경우에 따라 넣어주시면 됩니다 | STRING | (내그룹,승인대기,신청가능)|
+| filter | query값을 경우에 따라 넣어주시면 됩니다 | STRING | (내그룹,승인대기)|
 
 #### 성공(그룹 인증된 리스트)
-### **query로 wait 또는 apply를 요청하시면 됩니다
+### **query로 wait를 요청하시면 됩니다.
 ### 요청 예시
 ```
-{basaeUrl}/auth/groups (내 그룹목록)
+{basaeUrl}/auth/groups (내가 속한 그룹목록)
 {baseUrl}/auth/groups?filter=wait  (승인대기중 그룹목록)
+{baseUrl}/auth/groups/apply (그룹신청 가능 목록)
 ```
 
 ### **state는 INT형으로 0 --> 관리자     1 --> 일반사용자  ////  2 --> 그룹인증대기상태로 구분하시면 됩니다!!**
@@ -140,10 +141,64 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 {
     "status": 200,
     "success": true,
-    "message": "그룹 리스트 불러오기 성공",
-    "data": {
-        "myGroupList": []
-    }
+    "message": "내 그룹 대기유저 불러오기 성공",
+    "data": [
+        {
+            "groupIdx": 1,
+            "groupUserIdx": 72,
+            "state": 0,
+            "part": "PM",
+            "phoneNumber": "1000000000",
+            "groupName": "플레이스픽",
+            "groupImage": "https://user-images.githubusercontent.com/61861809/86872667-cf076b80-c117-11ea-9e63-a5ab1b4efbf6.png",
+            "userCount": 14,
+            "postCount": 14
+        },
+        {
+            "groupIdx": 3,
+            "groupUserIdx": 87,
+            "state": 2,
+            "part": "서버",
+            "phoneNumber": "010-2222222",
+            "groupName": "큐링",
+            "groupImage": "https://user-images.githubusercontent.com/61861809/86872681-d4fd4c80-c117-11ea-80ae-e08c5db81be6.PNG",
+            "userCount": 2,
+            "postCount": 2
+        },
+        {
+            "groupIdx": 4,
+            "groupUserIdx": 91,
+            "state": 2,
+            "part": "IOS",
+            "phoneNumber": "010-2222222",
+            "groupName": "몽글",
+            "groupImage": "https://user-images.githubusercontent.com/61861809/86872681-d4fd4c80-c117-11ea-80ae-e08c5db81be6.PNG",
+            "userCount": 2,
+            "postCount": 1
+        },
+        {
+            "groupIdx": 5,
+            "groupUserIdx": 92,
+            "state": 2,
+            "part": "서버",
+            "phoneNumber": "010-2222222",
+            "groupName": "유링크",
+            "groupImage": "https://user-images.githubusercontent.com/61861809/86872681-d4fd4c80-c117-11ea-80ae-e08c5db81be6.PNG",
+            "userCount": 2,
+            "postCount": 1
+        },
+        {
+            "groupIdx": 6,
+            "groupUserIdx": 94,
+            "state": 0,
+            "part": "PM",
+            "phoneNumber": "010-2222222",
+            "groupName": "러너스하이",
+            "groupImage": "https://user-images.githubusercontent.com/61861809/86872681-d4fd4c80-c117-11ea-80ae-e08c5db81be6.PNG",
+            "userCount": 1,
+            "postCount": 0
+        }
+    ]
 }
 ```
 #### 실패
