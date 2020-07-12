@@ -22,7 +22,6 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 ### 요청 바디
 | name | 데이터타입            | 설명 |
 | ------ | -------------------- |  ----|
-|  image   | file(JPG, JPEG, PNG) | 이미지 파일 (array 10개까지 )
 |placeIdx|NUMBER | 좋아요 하고싶은 번호 | 
 
 
@@ -46,7 +45,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 {
     "status": 400,
     "success": false,
-     "message": "유효하지 않는 placeIdx 입니다."
+     "message": "장소 없음."
 }
 ```
 
