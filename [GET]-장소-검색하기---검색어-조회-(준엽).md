@@ -26,6 +26,8 @@ token: token
 ### 응답 바디
 | key                        | 설명                        | 타입    | 비고          |
 | :---: | :---: | :---: | :---: |
+| count | 결과 갯수 | Number ||
+| result | 결과 데이터 | Array ||
 | placeIdx | 장소 index | Number |  |
 | placeName | 장소 이름 | String |  |
 | placeAddress | 장소 주소 | String |  |
@@ -61,74 +63,107 @@ token: token
     "status": 200,
     "success": true,
     "message": "장소 조회 성공",
-    "data": [
-        {
-            "placeIdx": 306286550517,
-            "placeName": "순남시래기 서강대점",
-            "placeAddress": "서울특별시 마포구 신수동 81-136",
-            "placeRoadAddress": "서울특별시 마포구 백범로 28 제2서강빌",
-            "placeMapX": 306286,
-            "placeMapY": 550517,
-            "placeCreatedAt": 1594044454,
-            "placeUpdatedAt": 1594044454,
-            "placeReview": "아니 난 여기 오늘 못감 ",
-            "category": {
-                "categoryIdx": 1,
-                "categoryName": "맛집"
-            },
-            "groupIdx": 1,
-            "placeViews": 0,
-            "tag": [
-                {
-                    "tagIdx": 1,
-                    "tagName": "가성비있는",
-                    "tagIsBasic": 0,
-                    "categoryIdx": 1
+    "data": {
+        "result": [
+            {
+                "placeIdx": 38,
+                "placeName": "최미삼 순대국 능동점",
+                "placeAddress": "경기도 화성시 능동 460-23",
+                "placeRoadAddress": "경기도 화성시 동탄지성로 187",
+                "placeMapX": 316331,
+                "placeMapY": 512587,
+                "placeCreatedAt": 1594406823,
+                "placeUpdatedAt": 1594406823,
+                "placeReview": "동탄 최미삼 순대국,,,, 무조건 먹어주세요 ㅠㅠ 특히 내장국밥이 진짜 진국입니다 ... 체고다.... 미쳤다.... 우와 .....",
+                "category": {
+                    "categoryIdx": 1,
+                    "categoryName": "맛집"
                 },
-                {
-                    "tagIdx": 2,
-                    "tagName": "해장하기좋은",
-                    "tagIsBasic": 0,
-                    "categoryIdx": 1
+                "groupIdx": 1,
+                "placeViews": 0,
+                "tag": [
+                    {
+                        "tagIdx": 1,
+                        "tagName": "가성비있는",
+                        "tagIsBasic": 0,
+                        "categoryIdx": 1
+                    },
+                    {
+                        "tagIdx": 2,
+                        "tagName": "해장하기좋은",
+                        "tagIsBasic": 0,
+                        "categoryIdx": 1
+                    },
+                    {
+                        "tagIdx": 6,
+                        "tagName": "밥술다되는",
+                        "tagIsBasic": 0,
+                        "categoryIdx": 1
+                    },
+                    {
+                        "tagIdx": 7,
+                        "tagName": "24시간",
+                        "tagIsBasic": 1,
+                        "categoryIdx": 1
+                    },
+                    {
+                        "tagIdx": 8,
+                        "tagName": "남녀분리화장실",
+                        "tagIsBasic": 1,
+                        "categoryIdx": 1
+                    },
+                    {
+                        "tagIdx": 9,
+                        "tagName": "내부화장실",
+                        "tagIsBasic": 1,
+                        "categoryIdx": 1
+                    }
+                ],
+                "subway": [
+                    {
+                        "subwayIdx": 25,
+                        "subwayName": "동대문역사문화공원역",
+                        "subwayLine": [
+                            2,
+                            4,
+                            5
+                        ]
+                    },
+                    {
+                        "subwayIdx": 4,
+                        "subwayName": "강변역",
+                        "subwayLine": [
+                            2
+                        ]
+                    },
+                    {
+                        "subwayIdx": 2,
+                        "subwayName": "신대방역",
+                        "subwayLine": [
+                            2
+                        ]
+                    },
+                    {
+                        "subwayIdx": 4,
+                        "subwayName": "강변역",
+                        "subwayLine": [
+                            2
+                        ]
+                    }
+                ],
+                "user": {
+                    "userIdx": 3,
+                    "userName": "최영훈",
+                    "email": "placepic3@google.com",
+                    "profileURL": ""
                 },
-                {
-                    "tagIdx": 3,
-                    "tagName": "단체석있는",
-                    "tagIsBasic": 0,
-                    "categoryIdx": 1
-                },
-                {
-                    "tagIdx": 7,
-                    "tagName": "24시간",
-                    "tagIsBasic": 1,
-                    "categoryIdx": 1
-                },
-                {
-                    "tagIdx": 8,
-                    "tagName": "남녀분리화장실",
-                    "tagIsBasic": 1,
-                    "categoryIdx": 1
-                },
-                {
-                    "tagIdx": 9,
-                    "tagName": "내부화장실",
-                    "tagIsBasic": 1,
-                    "categoryIdx": 1
-                }
-            ],
-            "subway": [],
-            "user": {
-                "userIdx": 3,
-                "userName": "최영훈",
-                "email": "test",
-                "profileURL": ""
-            },
-            "imageUrl": [
-                "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594044445998.png",
-                "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594044446010.jpeg"
-            ]
-        }
-    ]
+                "imageUrl": [
+                    "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594406822499.HEIC"
+                ]
+            }
+        ],
+        "count": 1
+    }
 }
 ```
 #### 실패
