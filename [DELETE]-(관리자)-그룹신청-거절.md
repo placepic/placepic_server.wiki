@@ -3,7 +3,7 @@
 
 | 메소드 | 경로 | 설명 |
 |:---:|:---:|:---:|
-| PUT | /auth/groups/admin/delete/:groupIdx| 그룹신청 거절 |
+| PUT | /auth/groups/admin/delete/:groupIdx/:userIdx| 그룹신청 거절 |
 
 ### 해당 뷰
 ![그룹신청 거절](https://github.com/placepic/placepic_server/blob/master/public/images/groupDenyView.PNG)
@@ -11,19 +11,16 @@
 
 ### 요청 예시
 ```
-{baseURL}/auth/groups/admin/delete/5
+{baseURL}/auth/groups/admin/delete/1/3
 ```
 
 
 ### 요청 쿼리 (또는 파라미터, 바디)
-| key                        | 설명                        | 타입    | 비고          |
+| key                        | 설명                       | 타입    | 비고          |
 | :---: | :---: | :---: | :---: |
 | groupIdx | 그룹 고유 번호 | INT | |
+| userIdx | 유저 고유 번호 | INT | |
 
-### 요청 바디
-| key                        | 설명                        | 타입    | 비고          |
-| :---: | :---: | :---: | :---: |
-| userIdx | 유저 고유 번호 | INT |  |
 
 #### 성공   
 * statuscode 200
