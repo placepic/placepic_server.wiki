@@ -4,7 +4,7 @@
 
 | 메소드 | 경로                 | 짧은 설명                 |
 | ------ | -------------------- | ------------------------- |
-| GET    | /auth/admin/groups/:groupIdx | 그룹 인증 대기 유저 불러오기  |
+| GET    | /auth/groups/admin/:groupIdx | 그룹 인증 대기 유저 불러오기  |
 
 ### 해당 뷰
 ![그룹 인증 대기 유저 조회](https://github.com/placepic/placepic_server/blob/master/public/images/groupWaitListView.PNG)
