@@ -7,7 +7,6 @@
 
 |이름|뷰 이미지|
 |---|---|
-|업로드뷰|![all](https://github.com/placepic/placepic_server/blob/master/public/images/issue4.png)|
 
 
 ### 카테고리 정보
