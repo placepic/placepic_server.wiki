@@ -3,7 +3,7 @@
 
 | 메소드 | 경로 | 설명 |
 |:---:|:---:|:---:|
-| PUT | /auth/groups/admin/delete/:groupIdx/:userIdx| 그룹신청 거절 |
+| DELETE | /auth/groups/admin/delete/:groupIdx/:userIdx| 그룹신청 거절 |
 
 ### 해당 뷰
 ![그룹신청 거절](https://github.com/placepic/placepic_server/blob/master/public/images/groupDenyView.PNG)
