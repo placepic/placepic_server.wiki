@@ -11,7 +11,7 @@
 
 ### 요청 예시
 ```
-{baseURL}/groups/admin/delete/5
+{baseURL}/auth/groups/admin/delete/5
 ```
 
 
