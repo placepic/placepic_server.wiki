@@ -48,8 +48,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 |keyword|STRING(Array) | 키워드 태그들 (array )|
 |placeInfo|STRING(Array) | 기본 정보 태그들 (array)|
 
-### 업로더 응답바디
-|uploader|Object|업로드 정보|
+### 업로더  Object 응답바디
 | name | 데이터타입            | 설명 |
 | ------ | -------------------- |  ----|
 |userName|STRING|업로더|
@@ -57,8 +56,8 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 |part|STRING|파트|
 |postCount|NUMBER|지금까지 작성한 글수|
 
-### likeList 응답바디
-|likeList|ObjectArray|좋아요 누른사람들 보기!|
+### likeList Object Array 응답바디
+
 | name | 데이터타입            | 설명 |
 | ------ | -------------------- |  ----|
 |userName|String|좋아요 한사람 이름|
