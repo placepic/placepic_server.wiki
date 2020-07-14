@@ -15,7 +15,7 @@ Content-Type: application/json
 token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4giLCJpYXQiOjE1OTM2OTkxODMsImV4cCI6MTU5NjI5MTE4MywiaXNzIjoicGxhY2VwaWMifQ.rmFbeBfviyEzbMlMM4b3bMMiRcNDDbiX8bQtwL_cuN0
 ```
 
-### 요청 쿼리 (또는 파라미터, 바디)
+### 요청 파라미터
 | key   | 설명   | 타입   | 비고     |
 | ----- | ------ | ------ | -------- |
 | groupIdx | 그룹 고유번호 | INTEGER | NON-NULL |
