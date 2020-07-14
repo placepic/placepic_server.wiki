@@ -32,108 +32,111 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 {
     "status": 200,
     "success": true,
-    "message": "내 그룹 대기유저 불러오기 성공",
-    "data": [
-        {
-            "groupIdx": 1,
-            "userIdx": 3,
-            "userName": "최영훈",
-            "profileImageUrl": "https://user-images.githubusercontent.com/61861809/86873001-6b317280-c118-11ea-941c-731a60d322dd.png",
-            "state": 1,
-            "part": "sopt",
-            "postCount": 8
-        },
-        {
-            "groupIdx": 1,
-            "userIdx": 79,
-            "userName": "이정연",
-            "profileImageUrl": null,
-            "state": 0,
-            "part": "PM",
-            "postCount": 5
-        },
-        {
-            "groupIdx": 1,
-            "userIdx": 90,
-            "userName": "김동관",
-            "profileImageUrl": null,
-            "state": 1,
-            "part": "서버",
-            "postCount": 2
-        },
-        {
-            "groupIdx": 1,
-            "userIdx": 77,
-            "userName": "김다혜",
-            "profileImageUrl": null,
-            "state": 1,
-            "part": "안드로이드",
-            "postCount": 0
-        },
-        {
-            "groupIdx": 1,
-            "userIdx": 83,
-            "userName": "박진수",
-            "profileImageUrl": null,
-            "state": 1,
-            "part": "안드로이드",
-            "postCount": 0
-        },
-        {
-            "groupIdx": 1,
-            "userIdx": 81,
-            "userName": "배민주",
-            "profileImageUrl": null,
-            "state": 1,
-            "part": "디자이너",
-            "postCount": 0
-        },
-        {
-            "groupIdx": 1,
-            "userIdx": 80,
-            "userName": "유희수",
-            "profileImageUrl": null,
-            "state": 1,
-            "part": "TI",
-            "postCount": 0
-        },
-        {
-            "groupIdx": 1,
-            "userIdx": 91,
-            "userName": "윤혁",
-            "profileImageUrl": null,
-            "state": 1,
-            "part": "안드",
-            "postCount": 0
-        },
-        {
-            "groupIdx": 1,
-            "userIdx": 84,
-            "userName": "이수정",
-            "profileImageUrl": null,
-            "state": 1,
-            "part": "안드로이드",
-            "postCount": 0
-        },
-        {
-            "groupIdx": 1,
-            "userIdx": 85,
-            "userName": "이승호",
-            "profileImageUrl": null,
-            "state": 1,
-            "part": "iOS",
-            "postCount": 0
-        },
-        {
-            "groupIdx": 1,
-            "userIdx": 89,
-            "userName": "홍준엽",
-            "profileImageUrl": null,
-            "state": 1,
-            "part": "서버",
-            "postCount": 0
-        }
-    ]
+    "message": "내 그룹 랭킹 유저 불러오기 성공",
+    "data": {
+        "userCnt": 11,
+        "userList": [
+            {
+                "groupIdx": 1,
+                "userIdx": 3,
+                "userName": "최영훈",
+                "profileImageUrl": "https://user-images.githubusercontent.com/61861809/86873001-6b317280-c118-11ea-941c-731a60d322dd.png",
+                "state": 1,
+                "part": "sopt",
+                "postCount": 8
+            },
+            {
+                "groupIdx": 1,
+                "userIdx": 79,
+                "userName": "이정연",
+                "profileImageUrl": null,
+                "state": 0,
+                "part": "PM",
+                "postCount": 5
+            },
+            {
+                "groupIdx": 1,
+                "userIdx": 90,
+                "userName": "김동관",
+                "profileImageUrl": null,
+                "state": 1,
+                "part": "서버",
+                "postCount": 1
+            },
+            {
+                "groupIdx": 1,
+                "userIdx": 80,
+                "userName": "유희수",
+                "profileImageUrl": null,
+                "state": 1,
+                "part": "TI",
+                "postCount": 1
+            },
+            {
+                "groupIdx": 1,
+                "userIdx": 77,
+                "userName": "김다혜",
+                "profileImageUrl": null,
+                "state": 1,
+                "part": "안드로이드",
+                "postCount": 0
+            },
+            {
+                "groupIdx": 1,
+                "userIdx": 83,
+                "userName": "박진수",
+                "profileImageUrl": null,
+                "state": 1,
+                "part": "안드로이드",
+                "postCount": 0
+            },
+            {
+                "groupIdx": 1,
+                "userIdx": 81,
+                "userName": "배민주",
+                "profileImageUrl": null,
+                "state": 1,
+                "part": "디자이너",
+                "postCount": 0
+            },
+            {
+                "groupIdx": 1,
+                "userIdx": 91,
+                "userName": "윤혁",
+                "profileImageUrl": null,
+                "state": 1,
+                "part": "안드",
+                "postCount": 0
+            },
+            {
+                "groupIdx": 1,
+                "userIdx": 84,
+                "userName": "이수정",
+                "profileImageUrl": null,
+                "state": 1,
+                "part": "안드로이드",
+                "postCount": 0
+            },
+            {
+                "groupIdx": 1,
+                "userIdx": 85,
+                "userName": "이승호",
+                "profileImageUrl": null,
+                "state": 1,
+                "part": "iOS",
+                "postCount": 0
+            },
+            {
+                "groupIdx": 1,
+                "userIdx": 89,
+                "userName": "홍준엽",
+                "profileImageUrl": null,
+                "state": 1,
+                "part": "서버",
+                "postCount": 0
+            }
+        ]
+    }
 }
 ```
 #### 실패 
