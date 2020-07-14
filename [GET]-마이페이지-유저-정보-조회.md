@@ -38,16 +38,14 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 {
     "status": 200,
     "success": true,
-    "message": "마이페이지 유저 불러오기 성공",
-  "data": [
-        {
-            "userName": "최영훈",
-            "part": "sopt",
-            "userImage": "https://user-images.githubusercontent.com/61861809/86873001-6b317280-c118-11ea-941c-731a60d322dd.png",
-            "state": 1,
-            "postCount": 2
-        }
-    ]
+    "message": "내 그룹 대기유저 불러오기 성공",
+    "data": {
+        "userName": "최영훈",
+        "part": "sopt",
+        "userImage": "https://user-images.githubusercontent.com/61861809/86873001-6b317280-c118-11ea-941c-731a60d322dd.png",
+        "state": 1,
+        "postCount": 2
+    }
 }
 ```
 #### 실패 
