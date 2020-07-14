@@ -13,7 +13,7 @@
 * [POST - 그룹신청 (동관)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EA%B7%B8%EB%A3%B9-%EC%8B%A0%EC%B2%AD(%EB%8F%99%EA%B4%80))
 * [GET - 그룹리스트 조회 (동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EA%B7%B8%EB%A3%B9-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C(%EB%8F%99%EA%B4%80))
 * [GET - 그룹유저 랭킹 조회(동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EA%B7%B8%EB%A3%B9-%EC%9C%A0%EC%A0%80-%EB%9E%AD%ED%82%B9-%EC%A1%B0%ED%9A%8C)
-* [GET - 그룹윶 랭킹 조회(페이지네이션)(동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EA%B7%B8%EB%A3%B9%EC%9C%A0%EC%A0%80-%EB%9E%AD%ED%82%B9-%EC%A1%B0%ED%9A%8C-(%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98-%EC%B6%94%EA%B0%80)-(%EB%8F%99%EA%B4%80))
+* [GET - 그룹유저 랭킹 조회(페이지네이션)(동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EA%B7%B8%EB%A3%B9%EC%9C%A0%EC%A0%80-%EB%9E%AD%ED%82%B9-%EC%A1%B0%ED%9A%8C-(%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98-%EC%B6%94%EA%B0%80)-(%EB%8F%99%EA%B4%80))
 
 ### 관리자(신청된 그룹 인증)
 * [GET - 그룹인증 대기 유저 조회 (동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-(%EA%B4%80%EB%A6%AC%EC%9E%90)-%EA%B7%B8%EB%A3%B9-%EC%9D%B8%EC%A6%9D-%EB%8C%80%EA%B8%B0-%EC%9C%A0%EC%A0%80-%EC%A1%B0%ED%9A%8C-(%EB%8F%99%EA%B4%80))
