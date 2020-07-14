@@ -25,6 +25,13 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 {baseURL}/auth/myInfo/3
 ```
 
+### Status 구분
+| 인덱스  | 설명   |
+| ----- | ------ | 
+| 0 | 남자 |
+| 1 | 여자 |
+| 2 | 기타 |
+
 #### 성공 
 * statusCode : 200
 ```json
