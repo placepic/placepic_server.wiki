@@ -6,8 +6,6 @@
 | ------ | -------------------- | ------------------------- |
 | GET    | /auth/myInfo/:groupIdx | 마이페이지 유저 정보 조회  |
 
-### 해당 뷰
-![그룹 인증 대기 유저 조회](https://github.com/placepic/placepic_server/blob/master/public/images/groupWaitListView.PNG)
 
 
 ### 요청 헤더
