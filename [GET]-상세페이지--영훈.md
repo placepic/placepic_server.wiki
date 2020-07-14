@@ -41,11 +41,24 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 |imageUrl|STRING(Array)| 이미지 array|
 |keyword|STRING(Array) | 키워드 태그들 (array )|
 |placeInfo|STRING(Array) | 기본 정보 태그들 (array)|
-||||
-||||
-||||
-||||
 
+### 업로더 응답바디
+|uploader|Object|업로드 정보|
+| name | 데이터타입            | 설명 |
+| ------ | -------------------- |  ----|
+|userName|STRING|업로더|
+|profileImageUrl|STRING|프사 이미지|
+|part|STRING|파트|
+|postCount|NUMBER|지금까지 작성한 글수|
+
+### likeList 응답바디
+|likeList|ObjectArray|좋아요 누른사람들 보기!|
+| name | 데이터타입            | 설명 |
+| ------ | -------------------- |  ----|
+|userName|String|좋아요 한사람 이름|
+|profileImageUrl|STRING|이사람 프사|
+|likeCreatedAt|NUMBER|좋아요 누른 시간(유닉스시간)|
+|part|STRING| 파트|
 
 
 
