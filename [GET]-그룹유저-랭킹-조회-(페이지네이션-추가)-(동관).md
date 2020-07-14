@@ -7,7 +7,7 @@
 | GET    | /auth/groups/userlist/:groupIdx | 그룹 유저 랭킹 조회  |
 
 ### 해당 뷰
-![그룹 인증 대기 유저 조회](https://github.com/placepic/placepic_server/blob/master/public/images/groupWaitListView.PNG)
+![그룹 유저 랭킹 조회](https://user-images.githubusercontent.com/61861809/87419017-b2829c00-c60d-11ea-8879-12f434f6ae43.PNG)
 
 
 ### 요청 헤더
