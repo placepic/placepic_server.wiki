@@ -41,8 +41,6 @@
 
 * [GET - 장소 검색하기/검색어 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%9E%A5%EC%86%8C-%EA%B2%80%EC%83%89%ED%95%98%EA%B8%B0---%EA%B2%80%EC%83%89%EC%96%B4-%EC%A1%B0%ED%9A%8C-(%EC%A4%80%EC%97%BD))
 
-### 검색 및 정렬
-
 ### place 게시물 관리
 * [POST - place 게시물 등록하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-Place-%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%9E%91%EC%84%B1)
 * [POST - 좋아요 등록하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EC%A2%8B%EC%95%84%EC%9A%94-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0---%EC%98%81%ED%9B%88)
