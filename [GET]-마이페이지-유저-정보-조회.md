@@ -6,7 +6,8 @@
 | ------ | -------------------- | ------------------------- |
 | GET    | /auth/myInfo/:groupIdx | 마이페이지 유저 정보 조회  |
 
-
+### 해당 뷰
+![그룹 인증 대기 유저 조회](https://user-images.githubusercontent.com/61861809/87466509-52ade480-c651-11ea-8cca-5f54b1155b17.PNG)
 
 ### 요청 헤더
 ```json
