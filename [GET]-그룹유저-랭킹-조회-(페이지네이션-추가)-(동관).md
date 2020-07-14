@@ -7,7 +7,7 @@
 | GET    | /auth/groups/userlist/:groupIdx | 그룹 유저 랭킹 조회  |
 
 ### 해당 뷰
-![그룹 유저 랭킹 조회](https://user-images.githubusercontent.com/61861809/87419017-b2829c00-c60d-11ea-8879-12f434f6ae43.PNG)
+![그룹 유저 랭킹 조회](https://user-images.githubusercontent.com/61861809/87419196-0ab99e00-c60e-11ea-89d0-191636a39fc5.PNG)
 
 
 ### 요청 헤더
