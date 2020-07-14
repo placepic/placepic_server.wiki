@@ -28,9 +28,9 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 ### Status 구분
 | 인덱스  | 설명   |
 | ----- | ------ | 
-| 0 | 남자 |
-| 1 | 여자 |
-| 2 | 기타 |
+| 0 | 관리자 |
+| 1 | 일반유저 |
+| 2 | 승인대기중 |
 
 #### 성공 
 * statusCode : 200
