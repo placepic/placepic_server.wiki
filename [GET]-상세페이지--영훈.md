@@ -102,7 +102,8 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
             "userName": "이정연",
             "profileImageUrl": null,
             "part": "PM",
-            "postCount": 8
+            "postCount": 8,
+            "deleteBtn": false
         },
         "likeList": [
             {
