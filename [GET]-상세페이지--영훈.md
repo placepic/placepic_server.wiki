@@ -48,6 +48,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 |imageUrl|STRING(Array)| 이미지 array|
 |keyword|STRING(Array) | 키워드 태그들 (array )|
 |placeInfo|STRING(Array) | 기본 정보 태그들 (array)|
+|profileImageUrl|STRING| 더 많은 정보 보러가기|
 
 ### 업로더  Object 응답바디
 | name | 데이터타입            | 설명 |
@@ -106,6 +107,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
             "postCount": 8,
             "deleteBtn": false
         },
+        "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594797939758.png",
         "likeList": [
             {
                 "userName": "최영훈",
