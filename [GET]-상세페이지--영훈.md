@@ -48,7 +48,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 |imageUrl|STRING(Array)| 이미지 array|
 |keyword|STRING(Array) | 키워드 태그들 (array )|
 |placeInfo|STRING(Array) | 기본 정보 태그들 (array)|
-|profileImageUrl|STRING| 더 많은 정보 보러가기|
+|mobileNaverMapLink|STRING| 더 많은 정보 보러가기|
 
 ### 업로더  Object 응답바디
 | name | 데이터타입            | 설명 |
