@@ -56,6 +56,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 |profileImageUrl|STRING|프사 이미지|
 |part|STRING|파트|
 |postCount|NUMBER|지금까지 작성한 글수|
+|deleteBtn|BOOLEAN|내가쓴글이면 true 남이쓴글이면 false|
 
 ### likeList Object Array 응답바디
 
