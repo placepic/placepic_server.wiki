@@ -35,9 +35,10 @@
  | 여성   |  1 | 
  | 없음   |  2   | 
 ```json
-{   
-    "status" : 200,
-    "message":"회원가입 성공"
+{
+    "status": 200,
+    "success": true,
+    "message": "회원 가입 성공"
 }
 ```
 
