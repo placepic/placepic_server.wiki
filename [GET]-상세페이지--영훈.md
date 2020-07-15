@@ -40,8 +40,8 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 |placeReview|STRING| 장소 리뷰 |
 |placeCreatedAt |NUMBER | 게시물 등록 시간|
 |placeRoadAddress|STRING| 도로명 주소|
-|isLiked | STRING| 내가 좋아요 눌렀는지 (서버에서 보낼땐 string으로 보냄)|
-|isBookmarked|STRING|내가 북마크 눌렀는지 (서버에서 보낼땐 string으로 보냄)| 
+|isLiked | **~~STRING~~ Boolean**| 내가 좋아요 눌렀는지 ~~(서버에서 보낼땐 string으로 보냄)~~|
+|isBookmarked|**~~STRING~~ Boolean**|내가 북마크 눌렀는지 ~~(서버에서 보낼땐 string으로 보냄)~~| 
 |likeCount|NUMBER| 좋아요 수|
 |bookmarkCount|NUMBER| 북마크 수|
 |subway|STRING(Array)| 지하철 역|
