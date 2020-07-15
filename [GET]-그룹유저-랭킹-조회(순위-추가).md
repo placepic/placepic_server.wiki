@@ -30,7 +30,6 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 * statusCode : 200
 ```json
 {
-  {
     "status": 200,
     "success": true,
     "message": "내 그룹 랭킹 불러오기 성공",
