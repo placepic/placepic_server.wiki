@@ -26,7 +26,7 @@
 * statuscode 200
 ```json
 {   
-    "statusCode" : 200,
+    "status" : 200,
     "success": true,
     "message": "내 그룹 대기유저 거절 성공"
 }
