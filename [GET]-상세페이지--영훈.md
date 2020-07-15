@@ -82,8 +82,8 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
         "placeReview": "(강남역과 신논현역 사이라지만 신논현역이 훨씬 가깝습니다!) 떡볶이 덕후들은 모르면 간첩이라는 곳이지만 굉장히 작은데다 구석에 숨어있어서 찾기가 어렵습니다. 신논현역 교보문고 쪽으로 나오시면 가까워요. 가게가 매우 좁고 테이블이 다닥다닥 붙어있어서 혼자 빠르게 먹고 나오기 적합합니다. 사람이 늘 많지만 회전율이 좋아요. 뚱뚱하고 쫄깃한 가래떡, 이게 뭐지? 싶지만 정말 독특한 조합으로 자꾸 먹게되는 감자샐러드, 그리고 중독적인 소스... 필자는 강경 밀떡파 이지만 여기에서만은 쌀떡 최고를 외칩니다. 참고로 포장시에는 감자샐러드가 제공되지 않습니다! ",
         "placeCreatedAt": 1594414499,
         "placeRoadAddress": "서울특별시 용산구 독서당로34길 16",
-        "isLiked": "true",
-        "isBookmarked": "false",
+        "isLiked": true,
+        "isBookmarked": false,
         "likeCount": 1,
         "bookmarkCount": 0,
         "subway": [
