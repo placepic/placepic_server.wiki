@@ -36,7 +36,7 @@
  | 없음   |  2   | 
 ```json
 {   
-    "statusCode" : 200,
+    "status" : 200,
     "message":"회원가입 성공"
 }
 ```
