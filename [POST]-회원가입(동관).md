@@ -37,16 +37,7 @@
 ```json
 {   
     "statusCode" : 200,
-    "message":"회원가입 성공",
-    "data":[
-        {   "statusCode":200,
-            "email":"ehdrhks0568@gmail.com",
-            "password": "1234",
-            "userName":"김동관",
-            "userBirth":"1995-01-21",
-            "gender": 1
-        }
-    ]
+    "message":"회원가입 성공"
 }
 ```
 
@@ -62,13 +53,13 @@
 ```
 
 
-* DB에러
+* 서버
 
 ```json
 {
-    "status": 600,
+    "status": 500,
     "success": false,
-    "message": "DB에러"
+    "message": "서버 내부 에러"
 }
 ```
 
