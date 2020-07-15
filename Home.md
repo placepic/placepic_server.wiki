@@ -45,11 +45,13 @@
 
 ### place 게시물 관리
 * [POST - place 게시물 등록하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-Place-%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%9E%91%EC%84%B1)
+* [DELETE - place 게시물 삭제하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-Place-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C---%EC%98%81%ED%9B%88)
 * [POST - 좋아요 등록하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EC%A2%8B%EC%95%84%EC%9A%94-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0---%EC%98%81%ED%9B%88)
 * [DELETE - 좋아요 취소하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C---%EC%98%81%ED%9B%88)
 * [GET - 좋아요 누른사람 리스트 보기(영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%A2%8B%EC%95%84%EC%9A%94-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0---%EC%98%81%ED%9B%88)
 * [POST - 북마크 등록하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EB%B6%81%EB%A7%88%ED%81%AC-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0---%EC%98%81%ED%9B%88)
 * [DELETE - 북마크 취소하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-%EB%B6%81%EB%A7%88%ED%81%AC-%EC%B7%A8%EC%86%8C--%EC%98%81%ED%9B%88)
 * [GET - 상세 페이지 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80--%EC%98%81%ED%9B%88)
+
 
 
