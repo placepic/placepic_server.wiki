@@ -24,7 +24,7 @@
 #### 성공
 * header statusCode : 200
 ```json
-{   "statusCode" : 200,
+{   "status" : 200,
     "success": true,
     "message": "로그인 성공",
     "data": {
