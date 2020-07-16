@@ -59,14 +59,6 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 |postCount|NUMBER|지금까지 작성한 글수|
 |deleteBtn|BOOLEAN|내가쓴글이면 true 남이쓴글이면 false|
 
-### likeList Object Array 응답바디
-
-| name | 데이터타입            | 설명 |
-| ------ | -------------------- |  ----|
-|userName|String|좋아요 한사람 이름|
-|profileImageUrl|STRING|이사람 프사|
-|likeCreatedAt|NUMBER|좋아요 누른 시간(유닉스시간)|
-|part|STRING| 파트|
 
 
 
@@ -107,21 +99,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
             "postCount": 8,
             "deleteBtn": false
         },
-        "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594797939758.png",
-        "likeList": [
-            {
-                "userName": "최영훈",
-                "profileImageUrl": "https://user-images.githubusercontent.com/61861809/86873001-6b317280-c118-11ea-941c-731a60d322dd.png",
-                "likeCreatedAt": 1594669894,
-                "part": "sopt"
-            },
-            {
-                "userName": "김동관",
-                "profileImageUrl": null,
-                "likeCreatedAt": 1594671830,
-                "part": "서버"
-            }
-        ]
+        "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594797939758.png"
     }
 }
 ```
