@@ -86,50 +86,36 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 * header statusCode: 200
 
 ```json
-{   
-    "status" : 200,
+{
+    "status": 200,
     "success": true,
     "message": "그룹 리스트 불러오기 성공",
-    "data": {
-        "myGroupList": [
-            {
-                "groupIdx": 2,
-                "groupUserIdx": 6,
-                "userIdx": 3,
-                "state": 2,
-                "part": "mutsa",
-                "phoneNumber": "010-1111-111",
-                "groupName": "group2Name",
-                "groupImage": "group2 image url",
-                "UserCount": 0,
-                "PostCount": 0
-            },
-            {
-                "groupIdx": 3,
-                "groupUserIdx": 7,
-                "userIdx": 3,
-                "state": 2,
-                "part": "server",
-                "phoneNumber": "010-1111-111",
-                "groupName": "group3Name",
-                "groupImage": "group3 image url",
-                "UserCount": 0,
-                "PostCount": 0
-            },
-            {
-                "groupIdx": 6,
-                "groupUserIdx": 10,
-                "userIdx": 3,
-                "state": 2,
-                "part": "web",
-                "phoneNumber": "012-1111-111",
-                "groupName": "group6Name",
-                "groupImage": "group6 image url",
-                "UserCount": 0,
-                "PostCount": 0
-            }
-        ]
-    }
+    "data": [
+        {
+            "groupIdx": 6,
+            "groupUserIdx": 102,
+            "userIdx": 3,
+            "state": 2,
+            "part": "SOPT",
+            "phoneNumber": "01012341234",
+            "groupName": "러너스하이",
+            "groupImage": "https://user-images.githubusercontent.com/61861809/86872681-d4fd4c80-c117-11ea-80ae-e08c5db81be6.PNG",
+            "userCount": 1,
+            "postCount": 0
+        },
+        {
+            "groupIdx": 5,
+            "groupUserIdx": 105,
+            "userIdx": 3,
+            "state": 2,
+            "part": "플플",
+            "phoneNumber": "0402458",
+            "groupName": "유링크",
+            "groupImage": "https://user-images.githubusercontent.com/61861809/86872681-d4fd4c80-c117-11ea-80ae-e08c5db81be6.PNG",
+            "userCount": 1,
+            "postCount": 1
+        }
+    ]
 }
 ```
 
