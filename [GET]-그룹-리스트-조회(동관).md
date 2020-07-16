@@ -141,7 +141,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 {
     "status": 200,
     "success": true,
-    "message": "내 그룹 대기유저 불러오기 성공",
+    "message": "지원 가능한 그룹조회 불러오기 성공",
     "data": [
         {
             "groupIdx": 1,
