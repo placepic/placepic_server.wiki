@@ -61,6 +61,7 @@ token: token
 | email | 작성자 이메일 | String | 이메일이 없으면 '' |
 | profileUrl | 작성자 프로필 url | String | 프로필이 없으면 '' |
 | imageUrl | 장소의 imageUrl들 | String[] | 0번 인덱스가 썸네일 이미지 |
+| likeCount | 좋아요 갯수 | Number |  |
 
 #### 성공
 ```json
@@ -186,7 +187,8 @@ token: token
                 },
                 "imageUrl": [
                     "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594414498901.jpeg"
-                ]
+                ],
+                likeCount: 2
             }
         ],
         "count": 2
