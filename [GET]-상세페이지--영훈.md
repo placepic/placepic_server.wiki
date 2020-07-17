@@ -49,6 +49,8 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 |keyword|STRING(Array) | 키워드 태그들 (array )|
 |placeInfo|STRING(Array) | 기본 정보 태그들 (array)|
 |mobileNaverMapLink|STRING| 더 많은 정보 보러가기|
+|placeMapX|Number| x좌표|
+|placeMapY|Number| y좌표|
 
 ### 업로더  Object 응답바디
 | name | 데이터타입            | 설명 |
@@ -99,7 +101,9 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
             "postCount": 8,
             "deleteBtn": false
         },
-        "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594797939758.png"
+        "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594797939758.png",
+        "placeMapX": 316331,
+        "placeMapY": 512587
     }
 }
 ```
