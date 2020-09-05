@@ -31,7 +31,6 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 | name | 데이터타입            | 설명 |
 | ------ | -------------------- |  ----|
 |  image   | file(JPG, JPEG, PNG) | 이미지 파일 (array 10개까지 )
-|**~~placeIdx~~**| **~~NUMBER~~** |  요청 바디에서 제거됨 | 
 |title |STRING | 장소 이름 |
 |address |STRING| 장소 주소 (null able) |
 |roadAddress |STRING | 장소 도로명 주소 (null able)|
