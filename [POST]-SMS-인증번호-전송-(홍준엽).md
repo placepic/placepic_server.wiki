@@ -20,6 +20,17 @@
 | -------- | -------- | ------ | ---- |
 | phoneNumber | 전화번호 | String |      |
 
+
+### 응답 바디
+| key                        | 설명                        | 타입    | 비고          |
+| :---: | :---: | :---: | :---: |
+| data | 네이버 클라우드 플랫폼의 reponse 데이터 statusCode | Object |  |
+| statusCode | NCP statusCode | String | NCP에서 넘어온 status code. 이외에 Response 헤더나 status는 200입니다! |
+| statusName | NCP statusName | String | 'success' |
+| requestId | NCP requestId | String |  |
+| requestTime | NCP requestTime | String |  |
+
+
 #### 성공
 * header statusCode : 200
 ```json
