@@ -9,7 +9,7 @@
 * [POST - 로그인 (동관)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8(%EB%8F%99%EA%B4%80))
 * [POST - 회원가입 (동관)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85(%EB%8F%99%EA%B4%80))
 * [POST - SMS 인증번호 전송 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-SMS-%EC%9D%B8%EC%A6%9D%EB%B2%88%ED%98%B8-%EC%A0%84%EC%86%A1-(%ED%99%8D%EC%A4%80%EC%97%BD))
-
+* [POST - SP3 회원가입 & 로그인 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-SP3-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-&-%EB%A1%9C%EA%B7%B8%EC%9D%B8-(%ED%99%8D%EC%A4%80%EC%97%BD))
 
 
 ### 그룹 관리
