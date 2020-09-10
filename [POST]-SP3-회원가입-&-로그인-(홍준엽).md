@@ -21,6 +21,11 @@
 | phoneNumber | 전화번호 | String |      |
 | certificationNumber | 인증번호 | String |  |
 
+### 응답 바디
+| key                        | 설명                        | 타입    | 비고          |
+| :---: | :---: | :---: | :---: |
+| accessToken | access token | String |  |
+
 
 #### 성공
 * header statusCode : 200
