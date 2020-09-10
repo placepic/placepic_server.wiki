@@ -38,7 +38,7 @@
 
 #### 실패
 
-* NO_PhoneNumber 
+* NULL_VALUE 
 
 ```json
 {
@@ -48,7 +48,7 @@
 }
 ```
 
-* NULL_VALUE 
+* 서버 내부 에러
 
 ```json
 {
