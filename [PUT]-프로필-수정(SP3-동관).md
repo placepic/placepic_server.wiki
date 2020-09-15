@@ -25,7 +25,6 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 ### 요청 바디
 | key                        | 설명                        | 타입    | 비고          |
 | :---: | :---: | :---: | :---: |
-| userIdx | 유저 고유 번호 | INT |  |
 | profileImageUrl | 이미지 파일 | 프로필 사진(file) (JPG, JPEG, PNG)  |  |
 | part | 파트 | String |  |
 
