@@ -31,8 +31,8 @@
 * [DELETE - 그룹신청 거절 (동관)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-(%EA%B4%80%EB%A6%AC%EC%9E%90)-%EA%B7%B8%EB%A3%B9%EC%8B%A0%EC%B2%AD-%EA%B1%B0%EC%A0%88)
 
 ### 마이페이지
-* [GET - 마이페이지 유저정보 조회 (동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
-* [GET - 마이페이지 내가쓴 글 목록 조회 (동관 SP3)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B8%80-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+* [GET - 유저정보 조회 (동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+* [GET - 내가쓴 글 목록 조회 (동관 SP3)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B8%80-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 * [GET - 북마크 한 게시물 조회 (준엽 SP3)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EB%B6%81%EB%A7%88%ED%81%AC-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0-(%EC%A4%80%EC%97%BD))
 
 ### 카테고리 & 키워드 & 지하철 조회 
