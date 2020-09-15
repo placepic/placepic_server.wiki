@@ -33,6 +33,8 @@
 ### 마이페이지
 * [GET - 마이페이지 유저정보 조회 (동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 * [GET - 마이페이지 내가쓴 글 목록 조회 (동관 SP3)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B8%80-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+* [GET - 북마크 한 게시물 조회 (준엽 SP3)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EB%B6%81%EB%A7%88%ED%81%AC-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0-(%EC%A4%80%EC%97%BD))
+
 ### 카테고리 & 키워드 & 지하철 조회 
 
 * [GET - 모든 카테고리와 모든 키워드 모든 장소 정보 태그 조회 (영훈)](https://github.com/placepic/placepic_server/wiki/GET---%EB%AA%A8%EB%93%A0-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EC%99%80-%EA%B0%81-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%9E%A5%EC%86%8C-%EC%A0%95%EB%B3%B4-%ED%83%9C%EA%B7%B8-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
@@ -54,7 +56,6 @@
 * [POST - 좋아요 등록하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EC%A2%8B%EC%95%84%EC%9A%94-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0---%EC%98%81%ED%9B%88)
 * [DELETE - 좋아요 취소하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C---%EC%98%81%ED%9B%88)
 * [GET - 좋아요 누른사람 리스트 보기(영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%A2%8B%EC%95%84%EC%9A%94-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0---%EC%98%81%ED%9B%88)
-* [GET - 북마크 한 게시물 조회 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EB%B6%81%EB%A7%88%ED%81%AC-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0-(%EC%A4%80%EC%97%BD))
 * [POST - 북마크 등록하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EB%B6%81%EB%A7%88%ED%81%AC-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0---%EC%98%81%ED%9B%88)
 * [DELETE - 북마크 취소하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-%EB%B6%81%EB%A7%88%ED%81%AC-%EC%B7%A8%EC%86%8C--%EC%98%81%ED%9B%88)
 * [GET - 상세 페이지 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80--%EC%98%81%ED%9B%88)
