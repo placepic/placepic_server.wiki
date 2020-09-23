@@ -41,6 +41,15 @@
 ```
 
 #### 실패
+* NO_USER (Do not exist phoneNumber)
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "존재하지 않는 회원입니다."
+}
+```
 
 * MISS_MATCH_CN
 
