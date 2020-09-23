@@ -4,7 +4,7 @@
 >
 > | 메소드 | 경로         | 설명 |
 > | ------ | ------------ | --------- |
-> | POST   | /auth/test/signin | SP3 회원가입 & 로그인 (phoneNumber 이용) |
+> | POST   | /auth/sp3/signin | SP3 회원가입 & 로그인 (phoneNumber 이용) |
 
 ### 해당 뷰
 -
