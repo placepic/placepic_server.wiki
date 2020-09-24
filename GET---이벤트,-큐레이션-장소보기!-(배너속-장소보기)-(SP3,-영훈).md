@@ -30,14 +30,12 @@ token: token
 ### 응답 바디
 | key                        | 설명                        | 타입    | 비고          |
 | :---: | :---: | :---: | :---: |
-| bannerIdx | 배너 인덱스 | Int |  |
 | bannerTitle | 배너 제목 | String ||
 | bannerBadgeName | 배너 뱃지 이름 | String |  |
 | bannerBadgeColor | 배너 뱃지 색 | String |  |
 | bannerDescription | 배너 설명 | String |  |
 | bannerCreatedAt | 배너 생성일 | int |  |
 | bannerImageUrl | 배너 이미지 | String |  |
-| groupIdx | 그룹 인덱스 | int |  |
 | placeIdx | 장소 인덱스 | int |  |
 | placeName | 장소 이름 | String | |
 | likeCount | 좋아요수 | Int |  |
@@ -52,39 +50,39 @@ token: token
     "message": "배너 리스트 조회 성공.",
     "data": {
         "banner": {
-            "bannerIdx": 2,
             "bannerTitle": "테스트",
             "bannerBadgeName": "테스트배지",
-            "bannerBadgeColor": "#5BC9A1",
             "bannerDescription": "ㄹㅇ테스트용이다",
+            "bannerBadgeColor": "#5BC9A1",
             "bannerCreatedAt": 15912351,
-            "bannerImageUrl": "ㅁ",
-            "groupIdx": 17
+            "bannerImageUrl": "ㅁ"
         },
         "places": [
             {
                 "placeIdx": 249,
                 "placeName": "롸카두들내쉬빌핫치킨",
-                "likeCount": 1,
+                "likeCnt": 0,
                 "subwayName": [
                     "용산역"
                 ],
+                "likeCount": 1,
                 "imageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600771352799.jpg"
             },
             {
                 "placeIdx": 250,
                 "placeName": "최미삼순대",
-                "likeCount": 1,
+                "likeCnt": 0,
                 "subwayName": [
                     "건대입구역",
                     "구의역"
                 ],
+                "likeCount": 1,
                 "imageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600926748291.png"
             },
             {
                 "placeIdx": 252,
                 "placeName": "선릉 루프",
-                "likeCount": 0,
+                "likeCnt": 0,
                 "subwayName": [
                     "종각역",
                     "공덕역"
