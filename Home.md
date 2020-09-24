@@ -25,11 +25,13 @@
 ### 홈(HOME SP3)
 * [GET - 홈 화면 장소리스트 조회(친생픽) 페이지네이션 X (동관SP3)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%ED%99%88-%ED%99%94%EB%A9%B4-%EC%9E%A5%EC%86%8C%EB%A6%AC%EC%8A%A4%ED%8A%B8-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98-X-(%EB%8F%99%EA%B4%80-SP3))
 * [GET - 홈 화면 장소리스트 조회(친생픽) 페이지네이션 (동관SP3)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%ED%99%88-%ED%99%94%EB%A9%B4-%EC%9E%A5%EC%86%8C%EB%A6%AC%EC%8A%A4%ED%8A%B8-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98-(%EB%8F%99%EA%B4%80-SP3))
+* [GET - 이벤트,큐레이션 배너 장소 보기(SP3,영훈)](https://github.com/placepic/placepic_server/wiki/GET---%EC%9D%B4%EB%B2%A4%ED%8A%B8,-%ED%81%90%EB%A0%88%EC%9D%B4%EC%85%98-%EC%9E%A5%EC%86%8C%EB%B3%B4%EA%B8%B0!-(%EB%B0%B0%EB%84%88%EC%86%8D-%EC%9E%A5%EC%86%8C%EB%B3%B4%EA%B8%B0)-(SP3,-%EC%98%81%ED%9B%88))
+
+
 ### 관리자(신청된 그룹 인증)
 * [GET - 그룹인증 대기 유저 조회 (동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-(%EA%B4%80%EB%A6%AC%EC%9E%90)-%EA%B7%B8%EB%A3%B9-%EC%9D%B8%EC%A6%9D-%EB%8C%80%EA%B8%B0-%EC%9C%A0%EC%A0%80-%EC%A1%B0%ED%9A%8C-(%EB%8F%99%EA%B4%80))
 * [PUT - 그룹신청 승인 (동관)](https://github.com/placepic/placepic_server/wiki/%5BPUT%5D-(%EA%B4%80%EB%A6%AC%EC%9E%90)-%EA%B7%B8%EB%A3%B9%EC%8B%A0%EC%B2%AD-%EC%8A%B9%EC%9D%B8)
 * [DELETE - 그룹신청 거절 (동관)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-(%EA%B4%80%EB%A6%AC%EC%9E%90)-%EA%B7%B8%EB%A3%B9%EC%8B%A0%EC%B2%AD-%EA%B1%B0%EC%A0%88)
-* [GET - 이벤트,큐레이션 배너 장소 보기(SP3,영훈)](https://github.com/placepic/placepic_server/wiki/GET---%EC%9D%B4%EB%B2%A4%ED%8A%B8,-%ED%81%90%EB%A0%88%EC%9D%B4%EC%85%98-%EC%9E%A5%EC%86%8C%EB%B3%B4%EA%B8%B0!-(%EB%B0%B0%EB%84%88%EC%86%8D-%EC%9E%A5%EC%86%8C%EB%B3%B4%EA%B8%B0)-(SP3,-%EC%98%81%ED%9B%88))
 
 ### 마이페이지
 * [GET - 유저정보 조회 (동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
