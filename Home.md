@@ -1,5 +1,5 @@
 # baseURI: 3.34.222.185:3000
-
+# 임시그룹번호 : 17번, 토큰 : slack channel 확인!
 
 ### API 명세서 예시
 * [POST - 명세서 예시 (영훈) ](https://github.com/placepic/placepic_server/wiki/%EC%98%88%EC%8B%9C)
