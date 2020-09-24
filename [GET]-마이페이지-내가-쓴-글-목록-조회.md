@@ -16,7 +16,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 ### 요청 파라미터
 | key   | 설명   | 타입   | 비고     |
 | ----- | ------ | ------ | -------- |
-| groupIdx | 그룹 고유번호 | INTEGER | NON-NULL |
+| groupIdx | 그룹 고유번호 | INTEGER | 그룹번호 : 17번 쓰세요~ |
 
 ### 요청 예시
 ```
