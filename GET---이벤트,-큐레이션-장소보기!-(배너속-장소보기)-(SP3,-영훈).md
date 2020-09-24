@@ -38,7 +38,7 @@ token: token
 | bannerImageUrl | 배너 이미지 | String |  |
 | placeIdx | 장소 인덱스 | int |  |
 | placeName | 장소 이름 | String | |
-| likeCount | 좋아요수 | Int |  |
+| likeCnt | 좋아요수 | Int |  |
 | imageUrl | 이미지 주소 |String |  |
 | subway | 지하철명 | Array String |  |
 
