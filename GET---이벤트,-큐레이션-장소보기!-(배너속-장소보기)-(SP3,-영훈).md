@@ -35,7 +35,7 @@ token: token
 | bannerBadgeName | 배너 뱃지 이름 | String |  |
 | bannerBadgeColor | 배너 뱃지 색 | String |  |
 | bannerDescription | 배너 설명 | String |  |
-| bannerCreatedAt | 배너 생성일 | String |  |
+| bannerCreatedAt | 배너 생성일 | int |  |
 | bannerImageUrl | 배너 이미지 | String |  |
 | groupIdx | 그룹 인덱스 | int |  |
 | placeIdx | 장소 인덱스 | int |  |
@@ -55,7 +55,7 @@ token: token
             "bannerIdx": 2,
             "bannerTitle": "테스트",
             "bannerBadgeName": "테스트배지",
-            "bannerBadgeColor": "5BC9A1",
+            "bannerBadgeColor": "#5BC9A1",
             "bannerDescription": "ㄹㅇ테스트용이다",
             "bannerCreatedAt": 15912351,
             "bannerImageUrl": "ㅁ",
