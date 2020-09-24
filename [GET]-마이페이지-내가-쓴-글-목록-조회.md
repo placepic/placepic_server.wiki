@@ -20,7 +20,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 
 ### 요청 예시
 ```
-{baseURL}/auth/myInfo/places/1
+{baseURL}/auth/myInfo/places/17
 ```
 
 
@@ -34,21 +34,36 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
     "data": {
         "UserPlace": [
             {
-                "placeIdx": 64,
-                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594544550022.png",
-                "placeName": "오레노라멘 본점",
+                "placeIdx": 249,
+                "placeName": "롸카두들내쉬빌핫치킨",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600771352799.jpg",
                 "likeCnt": 1,
-                "subwayName": "합정역"
+                "subway": [
+                    "용산역"
+                ]
             },
             {
-                "placeIdx": 164,
-                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1595016361187.jpg",
-                "placeName": "닭꼬얌",
-                "likeCnt": 6,
-                "subwayName": "상수역"
+                "placeIdx": 250,
+                "placeName": "최미삼순대",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600926748291.png",
+                "likeCnt": 0,
+                "subway": [
+                    "건대입구역",
+                    "구의역"
+                ]
+            },
+            {
+                "placeIdx": 252,
+                "placeName": "선릉 루프",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600930068012.jpeg",
+                "likeCnt": 1,
+                "subway": [
+                    "종각역",
+                    "공덕역"
+                ]
             }
         ],
-        "placeCount": 2
+        "placeCount": 3
     }
 }
 ```
