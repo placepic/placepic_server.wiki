@@ -39,7 +39,7 @@ token: token
 | placeIdx | 장소 인덱스 | int |  |
 | placeName | 장소 이름 | String | |
 | likeCnt | 좋아요수 | Int |  |
-| imageUrl | 이미지 주소 |String |  |
+| placeImageUrl | 이미지 주소 |String |  |
 | subway | 지하철명 | Array String |  |
 
 #### 성공
@@ -61,12 +61,11 @@ token: token
             {
                 "placeIdx": 249,
                 "placeName": "롸카두들내쉬빌핫치킨",
-                "likeCnt": 0,
+                "likeCnt": 1,
                 "subwayName": [
                     "용산역"
                 ],
-                "likeCount": 1,
-                "imageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600771352799.jpg"
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600771352799.jpg"
             },
             {
                 "placeIdx": 250,
@@ -76,18 +75,17 @@ token: token
                     "건대입구역",
                     "구의역"
                 ],
-                "likeCount": 1,
-                "imageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600926748291.png"
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600926748291.png"
             },
             {
                 "placeIdx": 252,
                 "placeName": "선릉 루프",
-                "likeCnt": 0,
+                "likeCnt": 1,
                 "subwayName": [
                     "종각역",
                     "공덕역"
                 ],
-                "imageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600930068041.jpeg"
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600930068041.jpeg"
             }
         ]
     }
