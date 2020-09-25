@@ -6,9 +6,6 @@
 | ------ | -------------------- | ------------------------- |
 | GET    | /auth/myInfo/:groupIdx | 마이페이지 유저 정보 조회  |
 
-### 해당 뷰
-![그룹 인증 대기 유저 조회](https://user-images.githubusercontent.com/61861809/87466509-52ade480-c651-11ea-8cca-5f54b1155b17.PNG)
-
 ### 요청 헤더
 ```json
 Content-Type: application/json
@@ -22,7 +19,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 
 ### 요청 예시
 ```
-{baseURL}/auth/myInfo/3
+{baseURL}/auth/myInfo/17
 ```
 
 ### Status 구분
@@ -30,7 +27,6 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 | ----- | ------ | 
 | 0 | 관리자 |
 | 1 | 일반유저 |
-| 2 | 승인대기중 |
 
 #### 성공 
 * statusCode : 200
@@ -38,13 +34,14 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 {
     "status": 200,
     "success": true,
-    "message": "내 그룹 대기유저 불러오기 성공",
+    "message": "프로필 조회 성공",
     "data": {
         "userName": "최영훈",
-        "part": "sopt",
-        "userImage": "https://user-images.githubusercontent.com/61861809/86873001-6b317280-c118-11ea-941c-731a60d322dd.png",
+        "part": "서버파트1",
+        "userImage": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600788295094.jpg",
         "state": 1,
-        "postCount": 2
+        "postCount": 3,
+        "bookMarkCnt": 1
     }
 }
 ```
