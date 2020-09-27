@@ -34,111 +34,75 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
     "message": "플레이스 조회 성공",
     "data": [
         {
-            "userIdx": 77,
-            "placeIdx": 241,
-            "groupIdx": 1,
-            "userName": "김다혜",
-            "part": "안드로이드",
-            "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594830364211.jpg",
-            "placeName": "홍곱창 동덕여대점",
-            "placeReview": "여기 안먹어봤음 동덕여대생 아니다.",
-            "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1598710108527.jpg",
-            "placeCreatedAt": 1598710108,
+            "userIdx": 188,
+            "placeIdx": 252,
+            "groupIdx": 17,
+            "userName": "최영훈",
+            "part": "서버파트1",
+            "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600788295094.jpg",
+            "placeName": "선릉 루프",
+            "placeReview": "선릉 루프탑이다 장소다",
+            "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600930068012.jpeg",
+            "placeCreatedAt": 1600930068,
             "subway": [
-                "월곡역"
-            ],
-            "tag": [
-                "밥술다되는"
-            ],
-            "likeCnt": 3
-        },
-        {
-            "userIdx": 77,
-            "placeIdx": 240,
-            "groupIdx": 1,
-            "userName": "김다혜",
-            "part": "안드로이드",
-            "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594830364211.jpg",
-            "placeName": "427월곡닭갈비",
-            "placeReview": "사진으로 설명이 다 됐다고 본다. 비주얼 죽이지 ? 볶음밥 시키면 사장님이 인원수대로 계란 후라이 해주셔. 최고야.",
-            "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1598665072977.jpg",
-            "placeCreatedAt": 1598665073,
-            "subway": [
-                "상월곡역"
-            ],
-            "tag": [
-                "가성비있는",
-                "단체석있는",
-                "화장실이쾌적한",
-                "남녀분리화장실",
-                "내부화장실",
-                "브레이크타임"
-            ],
-            "likeCnt": 4
-        },
-        {
-            "userIdx": 81,
-            "placeIdx": 235,
-            "groupIdx": 1,
-            "userName": "배민주",
-            "part": "디자이너",
-            "profileImageUrl": "https://user-images.githubusercontent.com/61861809/87662455-2e5f1e80-c79d-11ea-8a8f-6a61b0d493ca.jpg",
-            "placeName": "신닭발닭날개",
-            "placeReview": "인생 닭발집. 불냄새가 나는 무뼈양념닭발이 너무 맛있습니다.. 날치알 주먹밥과 함께라면 한끼식사도 뚝딱 ~~ 소주가 술술 ~~~ 갈릭소스에 찍어먹으면 그렇게 맛있을수가 없습니다",
-            "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1598630169845.jpg",
-            "placeCreatedAt": 1598630170,
-            "subway": [
-                "노원역"
+                "종각역",
+                "공덕역"
             ],
             "tag": [
                 "웨이팅이있는",
-                "밥술다되는"
+                "해장하기좋은",
+                "브레이크타임",
+                "내부화장실"
             ],
-            "likeCnt": 4
+            "likeCnt": 1
         },
         {
-            "userIdx": 77,
-            "placeIdx": 231,
-            "groupIdx": 1,
-            "userName": "김다혜",
-            "part": "안드로이드",
-            "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594830364211.jpg",
-            "placeName": "금돼지식당",
-            "placeReview": "방탄소년단이 좋아하는 식당이래서 가기 싫었는데 내가 또 삼겹살 킬러라서 안갈 수가 없었어. 그래서 갔지. 갔는데, 진짜 ,, 맛있더라,, 나 앞에서 다른거 너무 길게 써서 지쳐서 더 못쓰겠지만 여기 웨이팅은 좀 사악해도 먹을 가치가 있다고 봐. 다들 가자",
-            "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1598575770354.jpg",
-            "placeCreatedAt": 1598575770,
+            "userIdx": 188,
+            "placeIdx": 250,
+            "groupIdx": 17,
+            "userName": "최영훈",
+            "part": "서버파트1",
+            "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600788295094.jpg",
+            "placeName": "최미삼순대",
+            "placeReview": "최미삼 순대국 개ㅅ맛있따 진",
+            "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600926748291.png",
+            "placeCreatedAt": 1600926748,
             "subway": [
-                "약수역"
+                "건대입구역",
+                "구의역"
             ],
             "tag": [
-                "화장실이쾌적한",
                 "웨이팅이있는",
-                "밥술다되는",
-                "내부화장실",
-                "브레이크타임"
+                "해장하기좋은",
+                "브레이크타임",
+                "내부화장실"
             ],
-            "likeCnt": 3
+            "likeCnt": 0
         },
         {
-            "userIdx": 77,
-            "placeIdx": 230,
-            "groupIdx": 1,
-            "userName": "김다혜",
-            "part": "안드로이드",
-            "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594830364211.jpg",
-            "placeName": "진성한우곱창",
-            "placeReview": "가락시장은 회를 먹기 위해 간다 ? 아니, 난 진성한우곱창을 먹기 위해서 가. 여긴 진짜 그냥 미쳤어. 내가 살면서 먹어본 곱창 대창 중에 이 집을 이길 집은 없었고 내가 좀 한다는 방이동 별미곱창, 왕십리 제일곱창 다 가봤는데 진짜 진성한우에 쨉도 안돼. 나랑 정민이랑 여기 가면 아 배부르니까 조금만 먹고 나오자 하고 들어가서 모둠 3인분에 일인일국수 먹고 아 너무 맛있어서 주문을 더 안할 수가 없어서 라고 말하면서 나오는 집이야. 양이 적어서 그런거 아니냐고 ? 아니 노노 절대 아니야. 이 가격에 이 맛은 진짜 그냥 미쳤다고 봐. 내 지인들한테 여기 추천하고 욕 먹어본적 단 한 번 도 없 어. 아니 그냥 내가 추천한 데 중엔 맛없는 데가 없어 그러니까 믿고 먹자 ㅎㅎ",
-            "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1598575460726.jpg",
-            "placeCreatedAt": 1598575461,
+            "userIdx": 188,
+            "placeIdx": 249,
+            "groupIdx": 17,
+            "userName": "최영훈",
+            "part": "서버파트1",
+            "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600788295094.jpg",
+            "placeName": "롸카두들내쉬빌핫치킨",
+            "placeReview": "롸??롸카 뚜들뚜들 어쩌구 ...\n\n이름 외우기가 어려운..수제버거집 롸카두들내쉬빌핫취킨!\n\n가지각색 스티커 보드로 인테리어부터 힙한 느낌을 줍니당\n\n롯어쩌구 케어쩌구 패스트푸드버거 디폴트 소고기 패티랑 달리\n\n미쿡 내쉬빌 서타일 치킨을 맛볼 수 있어요! \n\n특히 맵기 조절이 가능해서 한쿡인 입맛에 딱입니당\n\n버거 종류 따라 다른 번을 쓴다는 점도 특색있어요!",
+            "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600771352799.jpg",
+            "placeCreatedAt": 1600771352,
             "subway": [
-                "가락시장역"
+                "용산역"
             ],
             "tag": [
-                "가성비있는",
                 "웨이팅이있는",
-                "밥술다되는"
+                "해장하기좋은",
+                "브레이크타임",
+                "내부화장실"
             ],
-            "likeCnt": 2
+            "likeCnt": 1
+        },
+        {
+            "totalPage": 1
         }
     ]
 }
