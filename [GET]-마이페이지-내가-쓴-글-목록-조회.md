@@ -38,7 +38,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
                 "placeName": "롸카두들내쉬빌핫치킨",
                 "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600771352799.jpg",
                 "likeCnt": 1,
-                "subway": [
+                "subwayName": [
                     "용산역"
                 ]
             },
@@ -46,8 +46,8 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
                 "placeIdx": 250,
                 "placeName": "최미삼순대",
                 "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600926748291.png",
-                "likeCnt": 0,
-                "subway": [
+                "likeCnt": 1,
+                "subwayName": [
                     "건대입구역",
                     "구의역"
                 ]
@@ -57,13 +57,40 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
                 "placeName": "선릉 루프",
                 "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600930068012.jpeg",
                 "likeCnt": 1,
-                "subway": [
+                "subwayName": [
                     "종각역",
                     "공덕역"
                 ]
+            },
+            {
+                "placeIdx": 254,
+                "placeName": "된장예술과술",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1601218431020.jpg",
+                "likeCnt": 1,
+                "subwayName": [
+                    "아차산역"
+                ]
+            },
+            {
+                "placeIdx": 255,
+                "placeName": "오약국",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1601264326313.jpg",
+                "likeCnt": 0,
+                "subwayName": [
+                    "양재시민의숲역"
+                ]
+            },
+            {
+                "placeIdx": 256,
+                "placeName": "된장예술과술",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1601264359926.jpg",
+                "likeCnt": 0,
+                "subwayName": [
+                    "오리역"
+                ]
             }
         ],
-        "placeCount": 3
+        "placeCount": 6
     }
 }
 ```
