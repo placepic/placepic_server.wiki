@@ -3,7 +3,7 @@
 
 | 메소드 | 경로 | 설명 |
 |:---:|:---:|:---:|
-| PUT | /auth/groups/admin/edit/:groupIdx | 그룹신청 승인 |
+| PUT | /auth/myInfo/edit/17| 그룹신청 승인 |
 
 ### 요청 헤더
 ```json
