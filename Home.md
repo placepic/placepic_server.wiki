@@ -21,7 +21,7 @@
 * [GET - 그룹유저 랭킹 조회 순위추가(동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EA%B7%B8%EB%A3%B9%EC%9C%A0%EC%A0%80-%EB%9E%AD%ED%82%B9-%EC%A1%B0%ED%9A%8C(%EC%88%9C%EC%9C%84-%EC%B6%94%EA%B0%80))
 * [GET - 그룹유저 랭킹 조회(페이지네이션)(동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EA%B7%B8%EB%A3%B9%EC%9C%A0%EC%A0%80-%EB%9E%AD%ED%82%B9-%EC%A1%B0%ED%9A%8C-(%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98-%EC%B6%94%EA%B0%80)-(%EB%8F%99%EA%B4%80))
 * [GET - 그룹유저 랭킹 조회 순위추가(페이지네이션)(동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EA%B7%B8%EB%A3%B9-%EC%9C%A0%EC%A0%80-%EB%9E%AD%ED%82%B9-%EC%A1%B0%ED%9A%8C-%EC%88%9C%EC%9C%84%ED%8F%AC%ED%95%A8(%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98))
-* [GET - 다른유저의 프로필 보기(동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EB%8B%A4%EB%A5%B8%EC%9C%A0%EC%A0%80%EC%9D%98-%ED%94%84%EB%A1%9C%ED%95%84-%EB%B3%B4%EA%B8%B0-(%EB%8F%99%EA%B4%80))
+* [GET - (SP3)다른유저의 프로필 보기(동관)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EB%8B%A4%EB%A5%B8%EC%9C%A0%EC%A0%80%EC%9D%98-%ED%94%84%EB%A1%9C%ED%95%84-%EB%B3%B4%EA%B8%B0-(%EB%8F%99%EA%B4%80))
 
 
 ### 홈(HOME SP3)
