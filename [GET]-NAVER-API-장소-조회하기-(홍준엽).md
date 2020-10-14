@@ -103,6 +103,14 @@ token: token
 }
 ```
 #### 실패
+* query 없음
+```json
+{
+    "status": 400,
+    "message": "필요한 값이 없습니다"
+}
+```
+
 * 서버 내부 에러
 ```json
 {
