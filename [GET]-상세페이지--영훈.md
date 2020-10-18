@@ -55,6 +55,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 ### 업로더  Object 응답바디
 | name | 데이터타입            | 설명 |
 | ------ | -------------------- |  ----|
+|userIdx|NUMBER|업로더idx|
 |userName|STRING|업로더|
 |profileImageUrl|STRING|프사 이미지|
 |part|STRING|파트|
@@ -95,6 +96,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
             "남녀분리화장실"
         ],
         "uploader": {
+            "userIdx": 188,
             "userName": "이정연",
             "profileImageUrl": null,
             "part": "PM",
