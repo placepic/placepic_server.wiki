@@ -34,95 +34,143 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
     "success": true,
     "message": "내 그룹 랭킹 불러오기 성공",
     "data": {
-        "userCnt": 11,
+        "userCnt": 17,
         "userList": [
             {
-                "userIdx": 90,
-                "userName": "김동관",
-                "profileImageUrl": null,
-                "part": "서버",
-                "postCount": 3,
+                "userIdx": 188,
+                "userName": "최영훈",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1602154704548.jpg",
+                "part": "인스타팀 짱",
+                "postCount": 8,
                 "rank": 1
             },
             {
-                "userIdx": 3,
-                "userName": "최영훈",
-                "profileImageUrl": "https://user-images.githubusercontent.com/61861809/86873001-6b317280-c118-11ea-941c-731a60d322dd.png",
-                "part": "SOPT",
-                "postCount": 2,
+                "userIdx": 197,
+                "userName": "유희수",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1602176050717.jpg",
+                "part": "유통무",
+                "postCount": 5,
                 "rank": 2
             },
             {
-                "userIdx": 77,
-                "userName": "김다혜",
-                "profileImageUrl": null,
-                "part": "안드로이드",
-                "postCount": 0,
+                "userIdx": 201,
+                "userName": "김동관",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1602235689803.jpg",
+                "part": "27기 디자인",
+                "postCount": 2,
                 "rank": 3
             },
             {
-                "userIdx": 83,
-                "userName": "박진수",
-                "profileImageUrl": null,
-                "part": "안드로이드",
-                "postCount": 0,
+                "userIdx": 204,
+                "userName": "수정이에요",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1603167981946.jpg",
+                "part": "야호셔ㅏ",
+                "postCount": 2,
                 "rank": 3
             },
             {
-                "userIdx": 81,
-                "userName": "배민주",
-                "profileImageUrl": null,
-                "part": "디자이너",
-                "postCount": 0,
+                "userIdx": 198,
+                "userName": "이유진",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1603005266116.jpg",
+                "part": "27기 iOSㅓㅓㅏ",
+                "postCount": 2,
                 "rank": 3
             },
             {
-                "userIdx": 80,
-                "userName": "유희수",
-                "profileImageUrl": null,
-                "part": "TI",
-                "postCount": 0,
+                "userIdx": 202,
+                "userName": "조희연",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1602561953986.jpg",
+                "part": "28기 디자인파트",
+                "postCount": 2,
                 "rank": 3
             },
             {
-                "userIdx": 91,
-                "userName": "윤혁",
-                "profileImageUrl": null,
-                "part": "안드",
-                "postCount": 0,
-                "rank": 3
-            },
-            {
-                "userIdx": 84,
+                "userIdx": 200,
                 "userName": "이수정",
-                "profileImageUrl": null,
-                "part": "안드로이드",
-                "postCount": 0,
-                "rank": 3
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1602961854227.jpg",
+                "part": "27기 안드로이드ZZ2",
+                "postCount": 1,
+                "rank": 7
             },
             {
-                "userIdx": 85,
+                "userIdx": 195,
+                "userName": "가짜계정입니다",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/placepic_default_user.png",
+                "part": "TestTest",
+                "postCount": 0,
+                "rank": -1
+            },
+            {
+                "userIdx": 193,
+                "userName": "김다혜",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1602242122122.jpg",
+                "part": "27기 안드로이드파트",
+                "postCount": 0,
+                "rank": -1
+            },
+            {
+                "userIdx": 190,
+                "userName": "박진수",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1602300717957.jpg",
+                "part": "SOPT 27기 안드로이드 파트",
+                "postCount": 0,
+                "rank": -1
+            },
+            {
+                "userIdx": 199,
+                "userName": "배민주",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1602670044978.jpg",
+                "part": "27기 디자인파트",
+                "postCount": 0,
+                "rank": -1
+            },
+            {
+                "userIdx": 203,
+                "userName": "이수진",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/placepic_default_user.png",
+                "part": "27기 서버파트",
+                "postCount": 0,
+                "rank": -1
+            },
+            {
+                "userIdx": 189,
                 "userName": "이승호",
-                "profileImageUrl": null,
-                "part": "iOS",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1602677385125.jpg",
+                "part": "와아아아아아아",
                 "postCount": 0,
-                "rank": 3
+                "rank": -1
             },
             {
-                "userIdx": 79,
+                "userIdx": 208,
                 "userName": "이정연",
-                "profileImageUrl": "https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2a5a6c71-2cf7-47cf-8a05-c3959dcecbb5/Unt",
-                "part": "PM",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/placepic_default_user.png",
+                "part": "플픽",
                 "postCount": 0,
-                "rank": 3
+                "rank": -1
             },
             {
-                "userIdx": 89,
-                "userName": "홍준엽",
-                "profileImageUrl": null,
-                "part": "서버",
+                "userIdx": 192,
+                "userName": "이정연",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/placepic_default_user.png",
+                "part": "SOPT 27기 웹파트",
                 "postCount": 0,
-                "rank": 3
+                "rank": -1
+            },
+            {
+                "userIdx": 209,
+                "userName": "혁",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/placepic_default_user.png",
+                "part": "27기 디자인파트 YB",
+                "postCount": 0,
+                "rank": -1
+            },
+            {
+                "userIdx": 205,
+                "userName": "홍준엽",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/placepic_default_user.png",
+                "part": "27기 웹파트",
+                "postCount": 0,
+                "rank": -1
             }
         ]
     }
