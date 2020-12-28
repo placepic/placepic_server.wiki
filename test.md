@@ -2,6 +2,61 @@
 {
     "status": 200,
     "success": true,
+    "message": "플레이스 조회 성공",
+    "data": {
+        "categoryIdx": 3,
+        "placeName": "카페아스타나",
+        "placeReview": "진짜 동탄에 생긴지 얼마안된 카페인데 너무이쁨... 그냥 앉아있으면 힐링되고 노트북 할 수 있는 공간도있고 무엇보다도 어린이들 노는곳도있어서 애기들 데리고가면 좋아할듯!",
+        "placeCreatedAt": 1603290207,
+        "placeRoadAddress": "경기도 화성시 기산동  26-1",
+        "placeMapX": 316265,
+        "placeMapY": 513352,
+        "isLiked": true,
+        "isBookmarked": false,
+        "likeCount": 6,
+        "bookmarkCount": 0,
+        "subway": [
+            "서동탄역"
+        ],
+        "imageUrl": [
+            "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1603290206820.jpg",
+            "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1603290207088.jpg",
+            "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1603290207241.jpg",
+            "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1603290207355.jpg",
+            "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1603290207557.jpg"
+        ],
+        "keyword": [
+            "와이파이빵빵한",
+            "콘센트많은",
+            "화장실이쾌적한",
+            "테이블이넓은",
+            "공부하기좋은",
+            "대화하기좋은",
+            "오래있기좋은"
+        ],
+        "placeInfo": [
+            "복층",
+            "남녀분리화장실",
+            "내부화장실",
+            "대형테이블"
+        ],
+        "uploader": {
+            "userIdx": 188,
+            "userName": "최영훈",
+            "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1604347672598.jpg",
+            "part": "인스타팀 짱",
+            "postCount": 15,
+            "deleteBtn": true
+        },
+        "mobileNaverMapLink": "http://m.map.naver.com/search2/search.nhn?query=카페아스타나&sm=hty&style=v5#/map/1"
+    }
+}
+```
+
+```json
+{
+    "status": 200,
+    "success": true,
     "message": "장소 조회 성공",
     "data": {
         "result": [
