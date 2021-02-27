@@ -40,13 +40,14 @@ token: token
 #### 성공(그룹 인증 대기 리스트)
 header statusCode: 200
 
-response data type
-- 프로필 image: string,
-  프로필 이름: string,
-  프로필 idx: int
-  댓글 생성 시간: int
-  댓글 내용: string
-  작성한 글 갯수: int
+### response data type
+| key   | 설명   | 타입   | 비고     |
+| ----- | ------ | ------ | ------ |
+| profileImageUrl | 프사 | string |  |
+| userIdx  | 사용자 인덱스 | int  |  |
+| createdAt | 댓글 생성 시간  | int  |  |
+| comment  | 댓글 내용 | string  |  |
+| userPlaceCnt  | 작성한 글 갯수 | int |  |
 
 
 #### 실패
