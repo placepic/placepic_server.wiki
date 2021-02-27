@@ -9,6 +9,7 @@
 
 ### 해당 뷰
 
+
 ### 요청 헤더
 
 ```json
@@ -29,8 +30,18 @@ token: token
 
 
 
+
 #### 성공(그룹 인증 대기 리스트)
 header statusCode: 200
+
+response data type
+- 프로필 image: string,
+  프로필 이름: string,
+  프로필 idx: int
+  댓글 생성 시간: int
+  댓글 내용: string
+  작성한 글 갯수: int
+
 
 #### 실패
 
