@@ -3,21 +3,27 @@
 
 | 메소드 | 경로                 | 짧은 설명                 |
 | ------ | -------------------- | ------------------------- |
-| POST    |  | 배너 생성 |
+| POST    | /group/:groupIdx/banner | 배너 생성 |
 
 ### 요청 헤더
 ```json
 Content-Type: multipartform-data
 token: token
 ```
-### 요청 쿼리 (또는 파라미터, 바디) ... 바디와 파라미터 쿼리 구분을 해줘야해요!
+### 요청 파라미터
+| key   | 설명   | 타입   | 비고     |
+| ----- | ------ | ------ | -------- |
+| groupIdx | 그룹 인덱스 | Int | NON-NULL |
+
+
+### 요청 바디
 | key   | 설명   | 타입   | 비고     |
 | ----- | ------ | ------ | -------- |
 | bannerTitle | 배너 제목 | String | not-null |
 | bannerBadgeName | 배너 뱃지 이름 | string | NON-NULL |
 | banerBadgeColor | 배너 뱃지 컬러 (#123413)  | String | NON-NULL | 
 | bannerDescription | 배너 설명 | String | NON-NULL |
-| groupIdx | 그룹 인덱스 | Int | NON-NULL |
+
 
 ### 응답 바디
 | key                        | 설명                        | 타입    | 비고          |
