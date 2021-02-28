@@ -7,7 +7,7 @@
 
 ### 요청 헤더
 ```json
-Content-Type: multipartform-data
+Content-Type: multipart/form-data;
 token: token
 ```
 ### 요청 파라미터
@@ -23,6 +23,7 @@ token: token
 | bannerBadgeName | 배너 뱃지 이름 | string | NON-NULL |
 | banerBadgeColor | 배너 뱃지 컬러 (#123413)  | String | NON-NULL | 
 | bannerDescription | 배너 설명 | String | NON-NULL |
+| image | 이미지 | file | NON-NULL |
 
 
 ### 응답 바디
