@@ -3,7 +3,7 @@
 
 | 메소드 | 경로                 | 짧은 설명                 |
 | ------ | -------------------- | ------------------------- |
-| POST    | /group/:groupIdx/banner | 배너 생성 |
+| POST    |places/group/:groupIdx/banner | 배너 생성 |
 
 ### 요청 헤더
 ```json
