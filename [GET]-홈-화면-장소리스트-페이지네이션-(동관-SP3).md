@@ -25,6 +25,11 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 {baseURL}/places/home/page/1?page=2
 ```
 
+### response body
+| key   | 설명   | 타입   | 비고     |
+| ----- | ------ | ------ | -------- |
+| isAdmin | 0: 관리자, 1: 일반회원 | INTEGER | NON-NULL |
+
 #### 성공 (PAGE = 1)
 * statusCode : 200
 ```json
