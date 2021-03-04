@@ -33,96 +33,125 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
     "success": true,
     "message": "플레이스 조회 성공",
     "data": {
+        "isAdmin": 0,
         "places": [
             {
                 "userIdx": 188,
-                "placeIdx": 254,
+                "placeIdx": 401,
                 "groupIdx": 17,
                 "userName": "최영훈",
-                "part": "수정마음소속이에요",
-                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600788295094.jpg",
-                "placeName": "된장예술과술",
-                "placeReview": "아 당연히되죠이제",
-                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1601218431020.jpg",
-                "placeCreatedAt": 1601218431,
+                "part": "인스타팀 짱",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1604347672598.jpg",
+                "placeName": "연돈",
+                "placeReview": "백종원이 오버한게 아님. 고기향 자체가 다르고 빵가루 튀김이 진짜맛있음... 그리고 안물림 ㅎㅎ 사장님보는데 연예인 보는 기분 들어서 신기했엉",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_400/1613728940398.jpg",
+                "placeCreatedAt": 1613728940,
+                "subway": [],
+                "tag": [
+                    "가성비좋은",
+                    "화장실이쾌적한",
+                    "웨이팅이있는",
+                    "분위기좋은",
+                    "친절한",
+                    "시끌벅적한",
+                    "인테리어예쁜",
+                    "맛으로승부하는",
+                    "예약가능한",
+                    "주차가능",
+                    "브레이크타임",
+                    "예약필수"
+                ],
+                "likeCnt": 3
+            },
+            {
+                "userIdx": 193,
+                "placeIdx": 397,
+                "groupIdx": 17,
+                "userName": "김다혜",
+                "part": "27기 안드로이드파트",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1602242122122.jpg",
+                "placeName": "투썸플레이스 서울시청점",
+                "placeReview": "언재ㅜ터져 터져라 터져\n",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_400/1613397414136.jpg",
+                "placeCreatedAt": 1613397414,
                 "subway": [
-                    "아차산역"
+                    "신당역"
                 ],
                 "tag": [
-                    "남녀분리화장실"
+                    "아담한",
+                    "혼자있기 좋은",
+                    "커피가 맛있는",
+                    "대형테이블",
+                    "개별룸"
                 ],
                 "likeCnt": 1
             },
             {
                 "userIdx": 188,
-                "placeIdx": 252,
+                "placeIdx": 393,
                 "groupIdx": 17,
                 "userName": "최영훈",
-                "part": "수정마음소속이에요",
-                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600788295094.jpg",
-                "placeName": "선릉 루프",
-                "placeReview": "선릉 루프탑이다 장소다",
-                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600930068012.jpeg",
-                "placeCreatedAt": 1600930068,
+                "part": "인스타팀 짱",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1604347672598.jpg",
+                "placeName": "코코이찌방야 건대스타시티점",
+                "placeReview": "진짜 매운맛 먹었는데 너무 매웠어요 ㅠ.ㅠ",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_400/1611726657786.jpg",
+                "placeCreatedAt": 1611726658,
                 "subway": [
-                    "종각역",
-                    "공덕역"
+                    "건대입구역"
                 ],
                 "tag": [
-                    "웨이팅이있는",
-                    "해장하기좋은",
-                    "브레이크타임",
-                    "내부화장실"
+                    "공간이넓은",
+                    "푸짐한",
+                    "맛으로승부하는",
+                    "예약가능한",
+                    "주차가능"
                 ],
                 "likeCnt": 1
             },
             {
-                "userIdx": 188,
-                "placeIdx": 250,
+                "userIdx": 204,
+                "placeIdx": 391,
                 "groupIdx": 17,
-                "userName": "최영훈",
-                "part": "수정마음소속이에요",
-                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600788295094.jpg",
-                "placeName": "최미삼순대",
-                "placeReview": "최미삼 순대국 개ㅅ맛있따 진",
-                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600926748291.png",
-                "placeCreatedAt": 1600926748,
+                "userName": "이수정",
+                "part": "귀여운수정이에요하하하",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1614493027955.jpg",
+                "placeName": "아침을여는세상 을지로지하쇼핑센터3구역점",
+                "placeReview": "확인용",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_400/1609778882986.jpg",
+                "placeCreatedAt": 1609778883,
                 "subway": [
-                    "건대입구역",
-                    "구의역"
+                    "신림역"
                 ],
                 "tag": [
-                    "웨이팅이있는",
                     "해장하기좋은",
-                    "브레이크타임",
-                    "내부화장실"
+                    "24시간",
+                    "개별룸"
                 ],
                 "likeCnt": 1
             },
             {
-                "userIdx": 188,
-                "placeIdx": 249,
+                "userIdx": 204,
+                "placeIdx": 362,
                 "groupIdx": 17,
-                "userName": "최영훈",
-                "part": "수정마음소속이에요",
-                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600788295094.jpg",
-                "placeName": "롸카두들내쉬빌핫치킨",
-                "placeReview": "롸??롸카 뚜들뚜들 어쩌구 ...\n\n이름 외우기가 어려운..수제버거집 롸카두들내쉬빌핫취킨!\n\n가지각색 스티커 보드로 인테리어부터 힙한 느낌을 줍니당\n\n롯어쩌구 케어쩌구 패스트푸드버거 디폴트 소고기 패티랑 달리\n\n미쿡 내쉬빌 서타일 치킨을 맛볼 수 있어요! \n\n특히 맵기 조절이 가능해서 한쿡인 입맛에 딱입니당\n\n버거 종류 따라 다른 번을 쓴다는 점도 특색있어요!",
-                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600771352799.jpg",
-                "placeCreatedAt": 1600771352,
+                "userName": "이수정",
+                "part": "귀여운수정이에요하하하",
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_200/1614493027955.jpg",
+                "placeName": "카카오프렌즈 강남점",
+                "placeReview": "죠르디가 계산해줌",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/w_400/1607072897274.jpg",
+                "placeCreatedAt": 1607072897,
                 "subway": [
-                    "용산역"
+                    "강남역"
                 ],
                 "tag": [
-                    "웨이팅이있는",
-                    "해장하기좋은",
-                    "브레이크타임",
-                    "내부화장실"
+                    "공간이넓은",
+                    "시끌벅적한"
                 ],
-                "likeCnt": 1
+                "likeCnt": 5
             }
         ],
-        "totalPage": 1
+        "totalPage": 10
     }
 }
 ```
