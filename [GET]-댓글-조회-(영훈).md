@@ -48,9 +48,10 @@ header statusCode: 200
 | key   | 설명   | 타입   | 비고     |
 | ----- | ------ | ------ | ------ |
 | commentIdx | 댓글 인덱스 | INT |  |
-| postCount | 이사람이 쓴 글 갯수 | INT |  |
-| profileImageUrl | 프사 | STRING |  |
-| userName | 이름 | STRING |  |
+| content | 댓글 내용 | STRING |  |
+| createdAt | 댓글 생성 시간 | INT |  |
+| updatedAt | 댓글 수정 시간 | STRING |  |
+| subComments | 대댓글 | [comment] |  |
 
 ```json
 {
