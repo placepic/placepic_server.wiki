@@ -69,4 +69,7 @@
 * [DELETE - 북마크 취소하기 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-%EB%B6%81%EB%A7%88%ED%81%AC-%EC%B7%A8%EC%86%8C--%EC%98%81%ED%9B%88)
 * [GET - 상세 페이지 (영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80--%EC%98%81%ED%9B%88)
 
-
+### 댓글
+- [POST - 댓글 생성(영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EB%8C%93%EA%B8%80-%EC%83%9D%EC%84%B1-(%EC%98%81%ED%9B%88))
+- [POST - 대댓글 생성(영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EB%8C%93%EA%B8%80-%EC%83%9D%EC%84%B1-(%EC%98%81%ED%9B%88))
+- [GET - 댓글 조회] ()
