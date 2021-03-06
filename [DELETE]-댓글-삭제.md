@@ -4,7 +4,7 @@
 >
 > | 메소드 | 경로         | 짧은 설명 |
 > | ------ | ------------ | --------- |
-> | DELETE | /places/:placeIdx/comment/:commentIdx | 해당 게시글에 댓글 달기 |
+> | DELETE | /places/:placeIdx/comment/:commentIdx | 댓글 삭제하기 |
 
 
 ### 해당 뷰
