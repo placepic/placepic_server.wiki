@@ -24,7 +24,7 @@ token: token
 | commentIdx | 댓글 인덱스 | INT | params |
 
 
-### 요청 바디
+### 요청 바디 (대댓글일때만 !!)
 * **대댓글이 아닌 일반댓글일땐 parentIdx값이 없으니까 body에 넣으시면 안됩니다 ~**
 
 | key      | 설명     | 타입   | 비고 |
