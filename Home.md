@@ -73,3 +73,4 @@
 - [POST - 댓글 생성(영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EB%8C%93%EA%B8%80-%EC%83%9D%EC%84%B1-(%EC%98%81%ED%9B%88))
 - [POST - 대댓글 생성(영훈)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-%EB%8C%80%EB%8C%93%EA%B8%80-%EC%83%9D%EC%84%B1-(%EC%98%81%ED%9B%88))
 - [GET - 댓글 조회(영훈)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-%EB%8C%93%EA%B8%80-%EC%A1%B0%ED%9A%8C-(%EC%98%81%ED%9B%88))
+- [DELETE - 댓글 삭제(동관)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C(%EB%8F%99%EA%B4%80))
