@@ -79,4 +79,4 @@
 ### 배너
 - [GET - 전체 배너 조회 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-ADMIN---%EC%A0%84%EC%B2%B4-%EB%B0%B0%EB%84%88-%EC%A1%B0%ED%9A%8C-(%EC%A4%80%EC%97%BD))
 - [GET - 배너 정보와 해당 배너에 등록된 장소 조회 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BGET%5D-ADMIN---%EB%B0%B0%EB%84%88%EC%97%90-%EB%93%B1%EB%A1%9D%EB%90%9C-%EC%9E%A5%EC%86%8C-%EC%A1%B0%ED%9A%8C-(%EC%A4%80%EC%97%BD))
-
+- [POST - 배너 등록 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-ADMIN---%EB%B0%B0%EB%84%88-%EB%93%B1%EB%A1%9D-(%EC%A4%80%EC%97%BD))
