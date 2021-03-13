@@ -4,7 +4,12 @@
 >
 > | 메소드 | 경로         | 짧은 설명 |
 > | ------ | ------------ | --------- |
-> | POST | /places/:placeIdx/comment | 해당 게시글에 댓글 달기 (댓글달기와 같은 엔드포인트) |
+> | POST | /places/:placeIdx/group/:groupIdx/comment | 해당 게시글에 댓글 달기 (댓글달기와 같은 엔드포인트) |
+
+# 수정사항
+1. endpoint 수정
+2. [400 에러 추가](#실패) 
+3. groupIdx를 파라미터로 받게 되었어요!
 
 
 ### 해당 뷰
@@ -49,6 +54,16 @@ header statusCode: 200
 
 
 #### 실패
+
+- 권한 에러
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "해당 그룹에 댓글을 달 수 없는 유저 입니다."
+}
+```
 
 * 서버 내부 에러 header statusCode: 500
 
