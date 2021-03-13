@@ -26,7 +26,7 @@ token: token
 | placeIdx | 게시글 인덱스 | INT | params |
 | groupIdx | 그룹 인덱스 | INT |  |
 
-### 요청 바디
+### ~~요청 바디~~
 | key   | 설명   | 타입   | 비고     |
 | ----- | ------ | ------ | ------ |
 | ~~groupIdx~~ | ~~그룹 인덱스~~ | ~~INT~~ |  |
