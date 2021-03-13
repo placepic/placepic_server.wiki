@@ -4,7 +4,12 @@
 >
 > | 메소드 | 경로         | 짧은 설명 |
 > | ------ | ------------ | --------- |
-> | POST | /places/:placeIdx/comment | 해당 게시글에 댓글 달기 |
+> | POST | /places/:placeIdx/group/:groupIdx/comment | 해당 게시글에 댓글 달기 |
+
+# 수정사항
+1. endpoint 수정
+2. 400 에러 추가 
+3. groupIdx를 파라미터로 받게 되었어요!
 
 
 ### 해당 뷰
@@ -21,6 +26,7 @@ token: token
 | key   | 설명   | 타입   | 비고     |
 | ----- | ------ | ------ | ------ |
 | placeIdx | 게시글 인덱스 | INT | params |
+| groupIdx | 그룹 인덱스 | INT | params |
 
 ### 요청 바디
 | key   | 설명   | 타입   | 비고     |
@@ -31,7 +37,7 @@ token: token
 #### 성공
 ### 요청 예시
 ```
-{basaeUrl}/places/:placeIdx/comment
+{basaeUrl}/places/:placeIdx/group/:groupIdx/comment 
 ```
 
 #### 성공(그룹 인증 대기 리스트)
@@ -48,6 +54,15 @@ header statusCode: 200
 
 
 #### 실패
+* 권한이 없는 유저
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "해당 그룹에 댓글을 달 수 없는 유저 입니다."
+}
+```
 
 * 서버 내부 에러 header statusCode: 500
 
