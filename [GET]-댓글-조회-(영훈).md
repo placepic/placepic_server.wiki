@@ -4,8 +4,10 @@
 >
 > | 메소드 | 경로         | 짧은 설명 |
 > | ------ | ------------ | --------- |
-> | POST | /places/:placeIdx/comment | 해당 게시글에 댓글 보기 |
+> | POST | /places/:placeIdx/group/:groupIdx/comment| 해당 게시글에 댓글 보기 |
 
+## 수정사항
+1. 엔드포인트 수정
 
 ### 해당 뷰
 
@@ -21,11 +23,12 @@ token: token
 | key   | 설명   | 타입   | 비고     |
 | ----- | ------ | ------ | ------ |
 | placeIdx | 게시글 인덱스 | INT | params |
+| groupIdx | 그룹 인덱스 | INT |  |
 
 ### 요청 바디
 | key   | 설명   | 타입   | 비고     |
 | ----- | ------ | ------ | ------ |
-| groupIdx | 그룹 인덱스 | INT |  |
+| ***groupIdx*** | 그룹 인덱스 | INT |  |
 
 
 #### 성공
