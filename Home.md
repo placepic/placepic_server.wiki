@@ -82,3 +82,4 @@
 - [POST - 배너 등록 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-ADMIN---%EB%B0%B0%EB%84%88-%EB%93%B1%EB%A1%9D-(%EC%A4%80%EC%97%BD))
 - [DELETE - 배너 삭제 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-ADMIN---%EB%B0%B0%EB%84%88-%EC%82%AD%EC%A0%9C-(%EC%A4%80%EC%97%BD))
 - [POST - 배너에 장소 등록 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BPOST%5D-ADMIN---%EB%B0%B0%EB%84%88%EC%97%90-%EC%9E%A5%EC%86%8C-%EB%93%B1%EB%A1%9D-(%EC%A4%80%EC%97%BD))
+- [DELETE - 배너에 장소 삭제 (준엽)](https://github.com/placepic/placepic_server/wiki/%5BDELETE%5D-ADMIN---%EB%B0%B0%EB%84%88%EC%97%90-%EC%9E%A5%EC%86%8C-%EC%82%AD%EC%A0%9C-(%EC%A4%80%EC%97%BD))
