@@ -67,6 +67,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
                     "예약필수"
                 ],
                 "likeCnt": 3
+                "commentCnt": 0
             },
             {
                 "userIdx": 193,
@@ -90,6 +91,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
                     "개별룸"
                 ],
                 "likeCnt": 1
+                "commentCnt": 0
             },
             {
                 "userIdx": 188,
@@ -113,6 +115,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
                     "주차가능"
                 ],
                 "likeCnt": 1
+                "commentCnt": 0
             },
             {
                 "userIdx": 204,
@@ -134,6 +137,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
                     "개별룸"
                 ],
                 "likeCnt": 1
+                "commentCnt": 0
             },
             {
                 "userIdx": 204,
@@ -154,6 +158,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
                     "시끌벅적한"
                 ],
                 "likeCnt": 5
+                "commentCnt": 0
             }
         ],
         "totalPage": 10
