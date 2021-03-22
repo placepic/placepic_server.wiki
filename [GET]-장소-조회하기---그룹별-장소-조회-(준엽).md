@@ -131,7 +131,9 @@ token: token
                 },
                 "imageUrl": [
                     "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594413065408.png"
-                ]
+                ],
+                "likeCnt": 5,
+                "commentCnt": 0
             },
             {
                 "placeIdx": 57,
@@ -211,7 +213,9 @@ token: token
                 },
                 "imageUrl": [
                     "https://sopt26.s3.ap-northeast-2.amazonaws.com/1594410321449.jpeg"
-                ]
+                ],
+                "likeCnt": 5,
+                "commentCnt": 0
             }
         ],
         "count": 2
