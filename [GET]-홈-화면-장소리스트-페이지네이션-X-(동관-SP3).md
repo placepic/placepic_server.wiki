@@ -53,6 +53,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
                 "내부화장실"
             ],
             "likeCnt": 1
+            "commentCnt": 0
         },
         {
             "userIdx": 188,
@@ -76,6 +77,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
                 "내부화장실"
             ],
             "likeCnt": 0
+            "commentCnt": 0
         },
         {
             "userIdx": 188,
@@ -98,6 +100,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
                 "내부화장실"
             ],
             "likeCnt": 1
+            "commentCnt": 0
         }
     ]
 }
