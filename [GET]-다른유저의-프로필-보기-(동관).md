@@ -27,32 +27,41 @@
     "success": true,
     "message": "다른유저의 프로필을 불러오는데 성공",
     "data": {
-        "UserInfo": [
-            {
-                "userName": "배민주",
-                "part": "27기 디자인파트",
-                "userImage": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1602175668328.jpg",
-                "state": 1,
-                "postCount": 2
-            }
-        ],
+        "UserInfo": {
+            "userName": "배민주",
+            "part": "27기 디자인파트",
+            "userImage": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1602670044978.jpg",
+            "state": 1,
+            "postCount": 3
+        },
         "UserPlace": [
             {
-                "placeIdx": 281,
-                "placeName": "신닭발닭날개",
-                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1602175855661.jpg",
-                "likeCnt": 0,
+                "placeIdx": 342,
+                "placeName": "동경야시장 강남점",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1605694712074.jpg",
+                "likeCnt": 1,
                 "subwayName": [
-                    "노원역"
+                    "강남역"
                 ]
             },
             {
-                "placeIdx": 285,
-                "placeName": "덕수궁 리에제 와플",
-                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1602177424538.jpg",
-                "likeCnt": 3,
+                "placeIdx": 344,
+                "placeName": "할리스커피 별내카페거리점",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1606101556099.jpg",
+                "likeCnt": 2,
                 "subwayName": [
-                    "테크노파크역"
+                    "화랑대역",
+                    "합정역",
+                    "당고개역"
+                ]
+            },
+            {
+                "placeIdx": 345,
+                "placeName": "대동집 강남역점",
+                "placeImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1606101656271.jpg",
+                "likeCnt": 2,
+                "subwayName": [
+                    "강남역"
                 ]
             }
         ]
