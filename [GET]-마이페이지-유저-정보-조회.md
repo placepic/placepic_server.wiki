@@ -36,12 +36,13 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
     "success": true,
     "message": "프로필 조회 성공",
     "data": {
-        "userName": "최영훈",
-        "part": "서버파트1",
-        "userImage": "https://sopt26.s3.ap-northeast-2.amazonaws.com/1600788295094.jpg",
+        "userName": "김동관",
+        "part": "27기 웹파트",
+        "groupName": "sopt",
+        "userImage": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1615827106589.jpg",
         "state": 1,
         "postCount": 3,
-        "bookMarkCnt": 1
+        "bookMarkCnt": 0
     }
 }
 ```
