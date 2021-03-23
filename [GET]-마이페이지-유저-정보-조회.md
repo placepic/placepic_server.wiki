@@ -26,7 +26,7 @@ token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjMsIm5hbWUiOiLstZzsmIHtm4gi
 | 인덱스  | 설명   |
 | ----- | ------ | 
 | 0 | 관리자 |
-| 1 | 일반유저 |
+| 1 | 멤버 |
 
 #### 성공 
 * statusCode : 200
