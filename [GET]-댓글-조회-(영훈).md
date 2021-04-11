@@ -55,6 +55,7 @@ header statusCode: 200
 | content | 댓글 내용 | STRING |  |
 | createdAt | 댓글 생성 시간 | INT |  |
 | updatedAt | 댓글 수정 시간 | STRING |  |
+| deleteBtn | 삭제버튼 | Boolean |  |  
 | subComments | 대댓글 | [comment] |  |
 
 ```json
@@ -75,21 +76,8 @@ header statusCode: 200
                 "content": "댓글 테스트다",
                 "createdAt": 1614862457,
                 "updatedAt": 1614862457,
+                "deleteBtn": true,
                 "subComments": [
-                    {
-                        "user": {
-                            "userIdx": 188,
-                            "postCount": 16,
-                            "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1604347672598.jpg",
-                            "userName": "최영훈"
-                        },
-                        "comment": {
-                            "commentIdx": 4,
-                            "content": "대댓글 테스트다",
-                            "createdAt": 1614869072,
-                            "updatedAt": 1614869072
-                        }
-                    },
                     {
                         "user": {
                             "userIdx": 188,
@@ -101,7 +89,8 @@ header statusCode: 200
                             "commentIdx": 5,
                             "content": "대댓글 테스트다",
                             "createdAt": 1614869077,
-                            "updatedAt": 1614869077
+                            "updatedAt": 1614869077,
+                            "deleteBtn": true
                         }
                     },
                     {
@@ -115,7 +104,8 @@ header statusCode: 200
                             "commentIdx": 6,
                             "content": "대댓글 테스트다",
                             "createdAt": 1614869122,
-                            "updatedAt": 1614869122
+                            "updatedAt": 1614869122,
+                            "deleteBtn": true
                         }
                     },
                     {
@@ -129,37 +119,8 @@ header statusCode: 200
                             "commentIdx": 7,
                             "content": "대댓글 테스트다",
                             "createdAt": 1614952648,
-                            "updatedAt": 1614952648
-                        }
-                    }
-                ]
-            }
-        },
-        {
-            "user": {
-                "userIdx": 188,
-                "postCount": 16,
-                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1604347672598.jpg",
-                "userName": "최영훈"
-            },
-            "comment": {
-                "commentIdx": 2,
-                "content": "댓글 테스트다",
-                "createdAt": 1614868982,
-                "updatedAt": 1614868982,
-                "subComments": [
-                    {
-                        "user": {
-                            "userIdx": 188,
-                            "postCount": 16,
-                            "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1604347672598.jpg",
-                            "userName": "최영훈"
-                        },
-                        "comment": {
-                            "commentIdx": 8,
-                            "content": "대댓글 테스트다",
-                            "createdAt": 1615036333,
-                            "updatedAt": 1615036333
+                            "updatedAt": 1614952648,
+                            "deleteBtn": true
                         }
                     }
                 ]
@@ -177,6 +138,87 @@ header statusCode: 200
                 "content": "댓글 테스트다",
                 "createdAt": 1614868983,
                 "updatedAt": 1614868983,
+                "deleteBtn": true,
+                "subComments": []
+            }
+        },
+        {
+            "user": {
+                "userIdx": 200,
+                "postCount": 1,
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1602961854227.jpg",
+                "userName": "이수정"
+            },
+            "comment": {
+                "commentIdx": 9,
+                "content": "대댓글 테스트다",
+                "createdAt": 1615037439,
+                "updatedAt": 1615037439,
+                "deleteBtn": true,
+                "subComments": []
+            }
+        },
+        {
+            "user": {
+                "userIdx": 201,
+                "postCount": 3,
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1605283575423.jpg",
+                "userName": "김동관"
+            },
+            "comment": {
+                "commentIdx": 10,
+                "content": "대댓글 테스트다",
+                "createdAt": 1615037447,
+                "updatedAt": 1615037447,
+                "deleteBtn": true,
+                "subComments": []
+            }
+        },
+        {
+            "user": {
+                "userIdx": 201,
+                "postCount": 3,
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1605283575423.jpg",
+                "userName": "김동관"
+            },
+            "comment": {
+                "commentIdx": 11,
+                "content": "대댓글 테스트다",
+                "createdAt": 1615037461,
+                "updatedAt": 1615037461,
+                "deleteBtn": true,
+                "subComments": []
+            }
+        },
+        {
+            "user": {
+                "userIdx": 201,
+                "postCount": 3,
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1605283575423.jpg",
+                "userName": "김동관"
+            },
+            "comment": {
+                "commentIdx": 12,
+                "content": "대댓글 테스트다",
+                "createdAt": 1615037466,
+                "updatedAt": 1615037466,
+                "deleteBtn": true,
+                "subComments": []
+            }
+        },
+        {
+            "user": {
+                "userIdx": 201,
+                "postCount": 3,
+                "profileImageUrl": "https://sopt26.s3.ap-northeast-2.amazonaws.com/images/origin/1605283575423.jpg",
+                "userName": "김동관"
+            },
+            "comment": {
+                "commentIdx": 13,
+                "content": "대댓글 테스트다",
+                "createdAt": 1615037467,
+                "updatedAt": 1615037467,
+                "deleteBtn": true,
                 "subComments": []
             }
         }
