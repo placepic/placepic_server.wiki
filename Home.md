@@ -1,4 +1,5 @@
-# baseURI: https://placepic.ml
+~baseURI: https://placepic.ml~
+# baseURI: https://placepic.ga
 # 임시그룹번호 : 17번, 토큰 : slack channel 확인!
 
 ### API 명세서 예시
